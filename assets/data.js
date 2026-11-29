@@ -1303,6 +1303,9 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-11-29",
   items: [
+    { title: "Hanuman Ansh", year: 2026, lang: "Hindi", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/83408780", note: "Directed by Vishal Chaturvedi · IMDb 8.5" },
+    { title: "Smurfs", year: 2025, lang: "English", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/81956608", note: "Directed by Chris Miller · IMDb 4.3", kids: true },
+    { title: "The Grudge", year: 2019, lang: "English", app: "SonyLIV", added: "2026-11-29", url: "https://www.sonyliv.com/movies/the-grudge-2020-1090557297", note: "Directed by Nicolas Pesce · IMDb 4.4" },
     { title: "Miami Vice", year: 2006, lang: "English", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/70044892", note: "Directed by Michael Mann · IMDb 6.1" },
     { title: "The Best Man Holiday", year: 2013, lang: "English", app: "Netflix", added: "2026-11-28", url: "https://www.netflix.com/title/70276715", note: "Directed by Malcolm D. Lee · IMDb 6.6" },
     { title: "Stuart Little 2", year: 2002, lang: "English", app: "SonyLIV", added: "2026-11-28", url: "https://www.sonyliv.com/movies/stuart-little-2-1090557113", note: "Directed by Rob Minkoff · IMDb 5.5", kids: true },
@@ -1314,9 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Enemy of the Smuggler", year: 2026, lang: "Tamil", app: "Sun NXT", added: "2026-11-26", url: "https://www.sunnxt.com/movie/detail/284811/enemy-of-the-smuggler/", note: "IMDb 9" },
     { title: "Supergirl", year: 2026, lang: "English", app: "JioHotstar", added: "2026-11-26", url: "https://www.hotstar.com/in/movies/supergirl/1271725797", note: "Directed by Craig Gillespie · IMDb 5.8" },
     { title: "The Body", year: 2019, lang: "Hindi", app: "JioHotstar", added: "2026-11-26", url: "https://www.hotstar.com/in/movies/the-body/1271726388", note: "Directed by Jeethu Joseph · IMDb 5.4" },
-    { title: "Inferno", year: 2016, lang: "English", app: "JioHotstar", added: "2026-11-26", url: "https://www.hotstar.com/in/movies/inferno/1271726300", note: "Directed by Ron Howard · IMDb 6.2" },
-    { title: "For Love of the Game", year: 1999, lang: "English", app: "JioHotstar", added: "2026-11-26", url: "https://www.hotstar.com/in/movies/for-love-of-the-game/1271726488", note: "Directed by Sam Raimi · IMDb 6.6" },
-    { title: "Love Story", year: 2021, lang: "Telugu", app: "Prime Video", added: "2026-11-26", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.c1dcd172-ae6c-49c4-b93a-97a517b2165b", note: "Directed by Sekhar Kammula · IMDb 6.8" },
   ],
 };
 
