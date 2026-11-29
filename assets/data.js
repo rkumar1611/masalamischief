@@ -1301,8 +1301,9 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-11-28",
+  checked: "2026-11-29",
   items: [
+    { title: "Miami Vice", year: 2006, lang: "English", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/70044892", note: "Directed by Michael Mann · IMDb 6.1" },
     { title: "The Best Man Holiday", year: 2013, lang: "English", app: "Netflix", added: "2026-11-28", url: "https://www.netflix.com/title/70276715", note: "Directed by Malcolm D. Lee · IMDb 6.6" },
     { title: "Stuart Little 2", year: 2002, lang: "English", app: "SonyLIV", added: "2026-11-28", url: "https://www.sonyliv.com/movies/stuart-little-2-1090557113", note: "Directed by Rob Minkoff · IMDb 5.5", kids: true },
     { title: "Ace Ventura: When Nature Calls", year: 1995, lang: "English", app: "Netflix", added: "2026-11-28", url: "https://www.netflix.com/title/215318", note: "Directed by Steve Oedekerk · IMDb 6.4" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Inferno", year: 2016, lang: "English", app: "JioHotstar", added: "2026-11-26", url: "https://www.hotstar.com/in/movies/inferno/1271726300", note: "Directed by Ron Howard · IMDb 6.2" },
     { title: "For Love of the Game", year: 1999, lang: "English", app: "JioHotstar", added: "2026-11-26", url: "https://www.hotstar.com/in/movies/for-love-of-the-game/1271726488", note: "Directed by Sam Raimi · IMDb 6.6" },
     { title: "Love Story", year: 2021, lang: "Telugu", app: "Prime Video", added: "2026-11-26", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.c1dcd172-ae6c-49c4-b93a-97a517b2165b", note: "Directed by Sekhar Kammula · IMDb 6.8" },
-    { title: "Zombie Reddy", year: 2021, lang: "Telugu", app: "Prime Video", added: "2026-11-26", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.4a33ab7c-791c-48f3-a87a-f869ceb43486", note: "Directed by Prasanth Varma · IMDb 6.7" },
   ],
 };
 
