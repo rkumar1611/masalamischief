@@ -1303,6 +1303,8 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-11-28",
   items: [
+    { title: "The Best Man Holiday", year: 2013, lang: "English", app: "Netflix", added: "2026-11-28", url: "https://www.netflix.com/title/70276715", note: "Directed by Malcolm D. Lee · IMDb 6.6" },
+    { title: "Stuart Little 2", year: 2002, lang: "English", app: "SonyLIV", added: "2026-11-28", url: "https://www.sonyliv.com/movies/stuart-little-2-1090557113", note: "Directed by Rob Minkoff · IMDb 5.5", kids: true },
     { title: "Ace Ventura: When Nature Calls", year: 1995, lang: "English", app: "Netflix", added: "2026-11-28", url: "https://www.netflix.com/title/215318", note: "Directed by Steve Oedekerk · IMDb 6.4" },
     { title: "Sonic the Hedgehog", year: 2020, lang: "English", app: "Netflix", added: "2026-11-27", url: "https://www.netflix.com/title/80217006", note: "Directed by Jeff Fowler · IMDb 6.5", kids: true },
     { title: "Hanuman Ansh", year: 2026, lang: "Hindi", app: "SonyLIV", added: "2026-11-27", url: "https://www.sonyliv.com/movies/hanuman-ansh-1090553605", note: "Directed by Vishal Chaturvedi · IMDb 8.5", kids: true },
@@ -1315,8 +1317,6 @@ const NEW_ON_OTT = {
     { title: "For Love of the Game", year: 1999, lang: "English", app: "JioHotstar", added: "2026-11-26", url: "https://www.hotstar.com/in/movies/for-love-of-the-game/1271726488", note: "Directed by Sam Raimi · IMDb 6.6" },
     { title: "Love Story", year: 2021, lang: "Telugu", app: "Prime Video", added: "2026-11-26", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.c1dcd172-ae6c-49c4-b93a-97a517b2165b", note: "Directed by Sekhar Kammula · IMDb 6.8" },
     { title: "Zombie Reddy", year: 2021, lang: "Telugu", app: "Prime Video", added: "2026-11-26", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.4a33ab7c-791c-48f3-a87a-f869ceb43486", note: "Directed by Prasanth Varma · IMDb 6.7" },
-    { title: "Spider-Man: Brand New Day", year: 2026, lang: "English", app: "Netflix", added: "2026-11-25", url: "https://www.netflix.com/title/82647423", note: "Directed by Destin Daniel Cretton · IMDb 7.9" },
-    { title: "September 5", year: 2025, lang: "English", app: "Netflix", added: "2026-11-25", url: "https://www.netflix.com/title/81785311", note: "Directed by Tim Fehlbaum · IMDb 7.1" },
   ],
 };
 
