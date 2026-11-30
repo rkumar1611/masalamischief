@@ -1303,6 +1303,7 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-11-29",
   items: [
+    { title: "Stuart Little 3: Call of the Wild", year: 2005, lang: "English", app: "SonyLIV", added: "2026-11-29", url: "https://www.sonyliv.com/movies/stuart-little-3-call-of-the-wild-1090557290", note: "Directed by Audu Paden · IMDb 4.3", kids: true },
     { title: "Hanuman Ansh", year: 2026, lang: "Hindi", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/83408780", note: "Directed by Vishal Chaturvedi · IMDb 8.5" },
     { title: "Smurfs", year: 2025, lang: "English", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/81956608", note: "Directed by Chris Miller · IMDb 4.3", kids: true },
     { title: "The Grudge", year: 2019, lang: "English", app: "SonyLIV", added: "2026-11-29", url: "https://www.sonyliv.com/movies/the-grudge-2020-1090557297", note: "Directed by Nicolas Pesce · IMDb 4.4" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Chor Nikal Ke Bhaga", year: 2023, lang: "Hindi", app: "Netflix", added: "2026-11-26", url: "https://www.netflix.com/title/81305487", note: "Directed by Ajay Singh · IMDb 7.2" },
     { title: "Enemy of the Smuggler", year: 2026, lang: "Tamil", app: "Sun NXT", added: "2026-11-26", url: "https://www.sunnxt.com/movie/detail/284811/enemy-of-the-smuggler/", note: "IMDb 9" },
     { title: "Supergirl", year: 2026, lang: "English", app: "JioHotstar", added: "2026-11-26", url: "https://www.hotstar.com/in/movies/supergirl/1271725797", note: "Directed by Craig Gillespie · IMDb 5.8" },
-    { title: "The Body", year: 2019, lang: "Hindi", app: "JioHotstar", added: "2026-11-26", url: "https://www.hotstar.com/in/movies/the-body/1271726388", note: "Directed by Jeethu Joseph · IMDb 5.4" },
   ],
 };
 
