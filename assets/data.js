@@ -1301,8 +1301,12 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-11-29",
+  checked: "2026-11-30",
   items: [
+    { title: "The Jane Austen Book Club", year: 2007, lang: "English", app: "Netflix", added: "2026-11-30", url: "https://www.netflix.com/title/70074299", note: "Directed by Robin Swicord · IMDb 6.7" },
+    { title: "Scoob!", year: 2020, lang: "English", app: "Netflix", added: "2026-11-30", url: "https://www.netflix.com/title/81198897", note: "Directed by Tony Cervone · IMDb 5.6", kids: true },
+    { title: "The Other Boleyn Girl", year: 2008, lang: "English", app: "Netflix", added: "2026-11-30", url: "https://www.netflix.com/title/70083114", note: "Directed by Justin Chadwick · IMDb 6.7" },
+    { title: "Fitoor", year: 2016, lang: "Hindi", app: "JioHotstar", added: "2026-11-30", url: "https://www.hotstar.com/in/movies/fitoor/1271726396", note: "Directed by Abhishek Kapoor · IMDb 5.5" },
     { title: "Stuart Little 3: Call of the Wild", year: 2005, lang: "English", app: "SonyLIV", added: "2026-11-29", url: "https://www.sonyliv.com/movies/stuart-little-3-call-of-the-wild-1090557290", note: "Directed by Audu Paden · IMDb 4.3", kids: true },
     { title: "Hanuman Ansh", year: 2026, lang: "Hindi", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/83408780", note: "Directed by Vishal Chaturvedi · IMDb 8.5" },
     { title: "Smurfs", year: 2025, lang: "English", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/81956608", note: "Directed by Chris Miller · IMDb 4.3", kids: true },
@@ -1313,10 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Ace Ventura: When Nature Calls", year: 1995, lang: "English", app: "Netflix", added: "2026-11-28", url: "https://www.netflix.com/title/215318", note: "Directed by Steve Oedekerk · IMDb 6.4" },
     { title: "Sonic the Hedgehog", year: 2020, lang: "English", app: "Netflix", added: "2026-11-27", url: "https://www.netflix.com/title/80217006", note: "Directed by Jeff Fowler · IMDb 6.5", kids: true },
     { title: "Hanuman Ansh", year: 2026, lang: "Hindi", app: "SonyLIV", added: "2026-11-27", url: "https://www.sonyliv.com/movies/hanuman-ansh-1090553605", note: "Directed by Vishal Chaturvedi · IMDb 8.5", kids: true },
-    { title: "Drishyam: The Conclusion", year: 2026, lang: "Hindi", app: "Netflix", added: "2026-11-26", url: "https://www.netflix.com/title/83074116", note: "Directed by Abhishek Pathak · IMDb 7.6" },
-    { title: "Chor Nikal Ke Bhaga", year: 2023, lang: "Hindi", app: "Netflix", added: "2026-11-26", url: "https://www.netflix.com/title/81305487", note: "Directed by Ajay Singh · IMDb 7.2" },
-    { title: "Enemy of the Smuggler", year: 2026, lang: "Tamil", app: "Sun NXT", added: "2026-11-26", url: "https://www.sunnxt.com/movie/detail/284811/enemy-of-the-smuggler/", note: "IMDb 9" },
-    { title: "Supergirl", year: 2026, lang: "English", app: "JioHotstar", added: "2026-11-26", url: "https://www.hotstar.com/in/movies/supergirl/1271725797", note: "Directed by Craig Gillespie · IMDb 5.8" },
   ],
 };
 
