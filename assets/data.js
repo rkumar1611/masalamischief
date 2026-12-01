@@ -1301,8 +1301,15 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-11-30",
+  checked: "2026-12-01",
   items: [
+    { title: "Gravity", year: 2013, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/70274337", note: "Directed by Alfonso Cuarón · IMDb 7.6" },
+    { title: "The Butterfly Effect", year: 2004, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/60033299", note: "Directed by J. Mackye Gruber  · IMDb 7.6" },
+    { title: "The Lego Batman Movie", year: 2017, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/80131731", note: "Directed by Chris McKay · IMDb 7.3", kids: true },
+    { title: "The Bad Guys 2", year: 2025, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/82175765", note: "Directed by Pierre Perifel · IMDb 7", kids: true },
+    { title: "The Fisher King", year: 1991, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/506621", note: "Directed by Terry Gilliam · IMDb 7.5" },
+    { title: "Taxi Driver", year: 1976, lang: "English", app: "SonyLIV", added: "2026-12-01", url: "https://www.sonyliv.com/movies/taxi-driver-1000131115", note: "Directed by Martin Scorsese · IMDb 8.2" },
+    { title: "The Possession of Hannah Grace", year: 2018, lang: "English", app: "SonyLIV", added: "2026-12-01", url: "https://www.sonyliv.com/movies/the-possession-of-hannah-grace-1090557651", note: "Directed by Diederik Van Rooijen · IMDb 5.3" },
     { title: "The Jane Austen Book Club", year: 2007, lang: "English", app: "Netflix", added: "2026-11-30", url: "https://www.netflix.com/title/70074299", note: "Directed by Robin Swicord · IMDb 6.7" },
     { title: "Scoob!", year: 2020, lang: "English", app: "Netflix", added: "2026-11-30", url: "https://www.netflix.com/title/81198897", note: "Directed by Tony Cervone · IMDb 5.6", kids: true },
     { title: "The Other Boleyn Girl", year: 2008, lang: "English", app: "Netflix", added: "2026-11-30", url: "https://www.netflix.com/title/70083114", note: "Directed by Justin Chadwick · IMDb 6.7" },
@@ -1310,13 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Stuart Little 3: Call of the Wild", year: 2005, lang: "English", app: "SonyLIV", added: "2026-11-29", url: "https://www.sonyliv.com/movies/stuart-little-3-call-of-the-wild-1090557290", note: "Directed by Audu Paden · IMDb 4.3", kids: true },
     { title: "Hanuman Ansh", year: 2026, lang: "Hindi", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/83408780", note: "Directed by Vishal Chaturvedi · IMDb 8.5" },
     { title: "Smurfs", year: 2025, lang: "English", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/81956608", note: "Directed by Chris Miller · IMDb 4.3", kids: true },
-    { title: "The Grudge", year: 2019, lang: "English", app: "SonyLIV", added: "2026-11-29", url: "https://www.sonyliv.com/movies/the-grudge-2020-1090557297", note: "Directed by Nicolas Pesce · IMDb 4.4" },
-    { title: "Miami Vice", year: 2006, lang: "English", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/70044892", note: "Directed by Michael Mann · IMDb 6.1" },
-    { title: "The Best Man Holiday", year: 2013, lang: "English", app: "Netflix", added: "2026-11-28", url: "https://www.netflix.com/title/70276715", note: "Directed by Malcolm D. Lee · IMDb 6.6" },
-    { title: "Stuart Little 2", year: 2002, lang: "English", app: "SonyLIV", added: "2026-11-28", url: "https://www.sonyliv.com/movies/stuart-little-2-1090557113", note: "Directed by Rob Minkoff · IMDb 5.5", kids: true },
-    { title: "Ace Ventura: When Nature Calls", year: 1995, lang: "English", app: "Netflix", added: "2026-11-28", url: "https://www.netflix.com/title/215318", note: "Directed by Steve Oedekerk · IMDb 6.4" },
-    { title: "Sonic the Hedgehog", year: 2020, lang: "English", app: "Netflix", added: "2026-11-27", url: "https://www.netflix.com/title/80217006", note: "Directed by Jeff Fowler · IMDb 6.5", kids: true },
-    { title: "Hanuman Ansh", year: 2026, lang: "Hindi", app: "SonyLIV", added: "2026-11-27", url: "https://www.sonyliv.com/movies/hanuman-ansh-1090553605", note: "Directed by Vishal Chaturvedi · IMDb 8.5", kids: true },
   ],
 };
 
