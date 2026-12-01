@@ -1303,6 +1303,7 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-01",
   items: [
+    { title: "Christy", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-01", url: "https://www.sonyliv.com/movies/christy-1000213417", note: "Directed by Alvin Henry · IMDb 4.9" },
     { title: "Gravity", year: 2013, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/70274337", note: "Directed by Alfonso Cuarón · IMDb 7.6" },
     { title: "The Butterfly Effect", year: 2004, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/60033299", note: "Directed by J. Mackye Gruber  · IMDb 7.6" },
     { title: "The Lego Batman Movie", year: 2017, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/80131731", note: "Directed by Chris McKay · IMDb 7.3", kids: true },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Fitoor", year: 2016, lang: "Hindi", app: "JioHotstar", added: "2026-11-30", url: "https://www.hotstar.com/in/movies/fitoor/1271726396", note: "Directed by Abhishek Kapoor · IMDb 5.5" },
     { title: "Stuart Little 3: Call of the Wild", year: 2005, lang: "English", app: "SonyLIV", added: "2026-11-29", url: "https://www.sonyliv.com/movies/stuart-little-3-call-of-the-wild-1090557290", note: "Directed by Audu Paden · IMDb 4.3", kids: true },
     { title: "Hanuman Ansh", year: 2026, lang: "Hindi", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/83408780", note: "Directed by Vishal Chaturvedi · IMDb 8.5" },
-    { title: "Smurfs", year: 2025, lang: "English", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/81956608", note: "Directed by Chris Miller · IMDb 4.3", kids: true },
   ],
 };
 
