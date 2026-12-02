@@ -1301,22 +1301,22 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-01",
+  checked: "2026-12-02",
   items: [
+    { title: "The Amazing Spider-Man", year: 2012, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70208599", note: "Directed by Marc Webb · IMDb 7" },
+    { title: "Venom: Let There Be Carnage", year: 2021, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/81199145", note: "Directed by Andy Serkis · IMDb 5.9" },
+    { title: "Easy A", year: 2010, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70123920", note: "Directed by Will Gluck · IMDb 7" },
+    { title: "The Fan", year: 1996, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/492003", note: "Directed by Tony Scott · IMDb 5.9" },
+    { title: "Emma.", year: 2020, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/81178288", note: "Directed by Autumn de Wilde · IMDb 6.7" },
+    { title: "First Sunday", year: 2008, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70082270", note: "Directed by David E. Talbert · IMDb 4.7" },
+    { title: "The Amazing Spider-Man 2", year: 2014, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70293702", note: "Directed by Marc Webb · IMDb 6.6" },
+    { title: "Uttar Da Puttar", year: 2026, app: "JioHotstar", added: "2026-12-02", url: "https://www.hotstar.com/in/movies/uttar-da-puttar/1271727883", note: "IMDb 8" },
+    { title: "Eileen", year: 2023, lang: "English", app: "JioHotstar", added: "2026-12-02", url: "https://www.hotstar.com/in/movies/eileen/1271724022", note: "Directed by William Oldroyd · IMDb 5.9" },
+    { title: "A Million Ways to Die in the West", year: 2014, lang: "English", app: "JioHotstar", added: "2026-12-02", url: "https://www.hotstar.com/in/movies/a-million-ways-to-die-in-the-west/1271727338", note: "Directed by Seth MacFarlane · IMDb 6.1" },
     { title: "Christy", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-01", url: "https://www.sonyliv.com/movies/christy-1000213417", note: "Directed by Alvin Henry · IMDb 4.9" },
     { title: "Gravity", year: 2013, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/70274337", note: "Directed by Alfonso Cuarón · IMDb 7.6" },
     { title: "The Butterfly Effect", year: 2004, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/60033299", note: "Directed by J. Mackye Gruber  · IMDb 7.6" },
     { title: "The Lego Batman Movie", year: 2017, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/80131731", note: "Directed by Chris McKay · IMDb 7.3", kids: true },
-    { title: "The Bad Guys 2", year: 2025, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/82175765", note: "Directed by Pierre Perifel · IMDb 7", kids: true },
-    { title: "The Fisher King", year: 1991, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/506621", note: "Directed by Terry Gilliam · IMDb 7.5" },
-    { title: "Taxi Driver", year: 1976, lang: "English", app: "SonyLIV", added: "2026-12-01", url: "https://www.sonyliv.com/movies/taxi-driver-1000131115", note: "Directed by Martin Scorsese · IMDb 8.2" },
-    { title: "The Possession of Hannah Grace", year: 2018, lang: "English", app: "SonyLIV", added: "2026-12-01", url: "https://www.sonyliv.com/movies/the-possession-of-hannah-grace-1090557651", note: "Directed by Diederik Van Rooijen · IMDb 5.3" },
-    { title: "The Jane Austen Book Club", year: 2007, lang: "English", app: "Netflix", added: "2026-11-30", url: "https://www.netflix.com/title/70074299", note: "Directed by Robin Swicord · IMDb 6.7" },
-    { title: "Scoob!", year: 2020, lang: "English", app: "Netflix", added: "2026-11-30", url: "https://www.netflix.com/title/81198897", note: "Directed by Tony Cervone · IMDb 5.6", kids: true },
-    { title: "The Other Boleyn Girl", year: 2008, lang: "English", app: "Netflix", added: "2026-11-30", url: "https://www.netflix.com/title/70083114", note: "Directed by Justin Chadwick · IMDb 6.7" },
-    { title: "Fitoor", year: 2016, lang: "Hindi", app: "JioHotstar", added: "2026-11-30", url: "https://www.hotstar.com/in/movies/fitoor/1271726396", note: "Directed by Abhishek Kapoor · IMDb 5.5" },
-    { title: "Stuart Little 3: Call of the Wild", year: 2005, lang: "English", app: "SonyLIV", added: "2026-11-29", url: "https://www.sonyliv.com/movies/stuart-little-3-call-of-the-wild-1090557290", note: "Directed by Audu Paden · IMDb 4.3", kids: true },
-    { title: "Hanuman Ansh", year: 2026, lang: "Hindi", app: "Netflix", added: "2026-11-29", url: "https://www.netflix.com/title/83408780", note: "Directed by Vishal Chaturvedi · IMDb 8.5" },
   ],
 };
 
