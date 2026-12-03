@@ -1303,6 +1303,9 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-02",
   items: [
+    { title: "War Room", year: 2015, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/80044538", note: "Directed by Alex Kendrick · IMDb 6.5" },
+    { title: "The Holiday", year: 2006, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70045854", note: "Directed by Nancy Meyers · IMDb 7" },
+    { title: "Elysium", year: 2013, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70251536", note: "Directed by Neill Blomkamp · IMDb 6.6" },
     { title: "The Amazing Spider-Man", year: 2012, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70208599", note: "Directed by Marc Webb · IMDb 7" },
     { title: "Venom: Let There Be Carnage", year: 2021, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/81199145", note: "Directed by Andy Serkis · IMDb 5.9" },
     { title: "Easy A", year: 2010, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70123920", note: "Directed by Will Gluck · IMDb 7" },
@@ -1314,9 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Eileen", year: 2023, lang: "English", app: "JioHotstar", added: "2026-12-02", url: "https://www.hotstar.com/in/movies/eileen/1271724022", note: "Directed by William Oldroyd · IMDb 5.9" },
     { title: "A Million Ways to Die in the West", year: 2014, lang: "English", app: "JioHotstar", added: "2026-12-02", url: "https://www.hotstar.com/in/movies/a-million-ways-to-die-in-the-west/1271727338", note: "Directed by Seth MacFarlane · IMDb 6.1" },
     { title: "Christy", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-01", url: "https://www.sonyliv.com/movies/christy-1000213417", note: "Directed by Alvin Henry · IMDb 4.9" },
-    { title: "Gravity", year: 2013, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/70274337", note: "Directed by Alfonso Cuarón · IMDb 7.6" },
-    { title: "The Butterfly Effect", year: 2004, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/60033299", note: "Directed by J. Mackye Gruber  · IMDb 7.6" },
-    { title: "The Lego Batman Movie", year: 2017, lang: "English", app: "Netflix", added: "2026-12-01", url: "https://www.netflix.com/title/80131731", note: "Directed by Chris McKay · IMDb 7.3", kids: true },
   ],
 };
 
