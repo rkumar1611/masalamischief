@@ -1301,22 +1301,22 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-02",
+  checked: "2026-12-04",
   items: [
+    { title: "Por Thozhil", year: 2023, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/por-thozhil-1000231232", note: "Directed by Vignesh Raja · IMDb 8" },
+    { title: "Adiyae!", year: 2023, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/adiyae-1000242024", note: "Directed by Vignesh Karthick · IMDb 6.3" },
+    { title: "Vaazhl", year: 2021, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/vaazhl-1000126114", note: "Directed by Arun Prabu Purushothaman · IMDb 6.7" },
+    { title: "Cobra", year: 2022, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/cobra-1000190442", note: "Directed by R. Ajay Gnanamuthu · IMDb 5.9" },
+    { title: "Nenjuku Needhi", year: 2022, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/nenjuku-needhi-1000176017", note: "Directed by Arunraja Kamaraj · IMDb 7.1" },
+    { title: "Mission: Impossible - The Final Reckoning", year: 2025, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/81610575", note: "Directed by Christopher McQuarrie · IMDb 7.1" },
+    { title: "Fast Five", year: 2011, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/70157102", note: "Directed by Justin Lin · IMDb 7.3" },
+    { title: "The Fast and the Furious: Tokyo Drift", year: 2006, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/70044885", note: "Directed by Justin Lin · IMDb 6.1" },
+    { title: "The Fate of the Furious", year: 2017, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/80150243", note: "Directed by F. Gary Gray · IMDb 6.6" },
+    { title: "Fast & Furious Presents: Hobbs & Shaw", year: 2019, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/81073022", note: "Directed by David Leitch · IMDb 6.4" },
     { title: "War Room", year: 2015, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/80044538", note: "Directed by Alex Kendrick · IMDb 6.5" },
     { title: "The Holiday", year: 2006, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70045854", note: "Directed by Nancy Meyers · IMDb 7" },
     { title: "Elysium", year: 2013, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70251536", note: "Directed by Neill Blomkamp · IMDb 6.6" },
     { title: "The Amazing Spider-Man", year: 2012, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70208599", note: "Directed by Marc Webb · IMDb 7" },
-    { title: "Venom: Let There Be Carnage", year: 2021, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/81199145", note: "Directed by Andy Serkis · IMDb 5.9" },
-    { title: "Easy A", year: 2010, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70123920", note: "Directed by Will Gluck · IMDb 7" },
-    { title: "The Fan", year: 1996, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/492003", note: "Directed by Tony Scott · IMDb 5.9" },
-    { title: "Emma.", year: 2020, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/81178288", note: "Directed by Autumn de Wilde · IMDb 6.7" },
-    { title: "First Sunday", year: 2008, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70082270", note: "Directed by David E. Talbert · IMDb 4.7" },
-    { title: "The Amazing Spider-Man 2", year: 2014, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70293702", note: "Directed by Marc Webb · IMDb 6.6" },
-    { title: "Uttar Da Puttar", year: 2026, app: "JioHotstar", added: "2026-12-02", url: "https://www.hotstar.com/in/movies/uttar-da-puttar/1271727883", note: "IMDb 8" },
-    { title: "Eileen", year: 2023, lang: "English", app: "JioHotstar", added: "2026-12-02", url: "https://www.hotstar.com/in/movies/eileen/1271724022", note: "Directed by William Oldroyd · IMDb 5.9" },
-    { title: "A Million Ways to Die in the West", year: 2014, lang: "English", app: "JioHotstar", added: "2026-12-02", url: "https://www.hotstar.com/in/movies/a-million-ways-to-die-in-the-west/1271727338", note: "Directed by Seth MacFarlane · IMDb 6.1" },
-    { title: "Christy", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-01", url: "https://www.sonyliv.com/movies/christy-1000213417", note: "Directed by Alvin Henry · IMDb 4.9" },
   ],
 };
 
