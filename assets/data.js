@@ -1303,6 +1303,8 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-04",
   items: [
+    { title: "Adiyae!", year: 2023, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/adiyae-1000242026", note: "Directed by Vignesh Karthick · IMDb 6.3" },
+    { title: "Nenjuku Needhi", year: 2022, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/nenjuku-needhi-1000176047", note: "Directed by Arunraja Kamaraj · IMDb 7.1" },
     { title: "Por Thozhil", year: 2023, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/por-thozhil-1000231232", note: "Directed by Vignesh Raja · IMDb 8" },
     { title: "Adiyae!", year: 2023, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/adiyae-1000242024", note: "Directed by Vignesh Karthick · IMDb 6.3" },
     { title: "Vaazhl", year: 2021, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/vaazhl-1000126114", note: "Directed by Arun Prabu Purushothaman · IMDb 6.7" },
@@ -1315,8 +1317,6 @@ const NEW_ON_OTT = {
     { title: "The Fate of the Furious", year: 2017, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/80150243", note: "Directed by F. Gary Gray · IMDb 6.6" },
     { title: "Fast & Furious Presents: Hobbs & Shaw", year: 2019, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/81073022", note: "Directed by David Leitch · IMDb 6.4" },
     { title: "War Room", year: 2015, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/80044538", note: "Directed by Alex Kendrick · IMDb 6.5" },
-    { title: "The Holiday", year: 2006, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70045854", note: "Directed by Nancy Meyers · IMDb 7" },
-    { title: "Elysium", year: 2013, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70251536", note: "Directed by Neill Blomkamp · IMDb 6.6" },
   ],
 };
 
