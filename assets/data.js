@@ -1308,6 +1308,7 @@ const NEW_ON_OTT = {
     { title: "Vaazhl", year: 2021, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/vaazhl-1000126114", note: "Directed by Arun Prabu Purushothaman · IMDb 6.7" },
     { title: "Cobra", year: 2022, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/cobra-1000190442", note: "Directed by R. Ajay Gnanamuthu · IMDb 5.9" },
     { title: "Nenjuku Needhi", year: 2022, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/nenjuku-needhi-1000176017", note: "Directed by Arunraja Kamaraj · IMDb 7.1" },
+    { title: "Going in Style", year: 2017, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/80089006", note: "Directed by Zach Braff · IMDb 6.6" },
     { title: "Mission: Impossible - The Final Reckoning", year: 2025, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/81610575", note: "Directed by Christopher McQuarrie · IMDb 7.1" },
     { title: "Fast Five", year: 2011, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/70157102", note: "Directed by Justin Lin · IMDb 7.3" },
     { title: "The Fast and the Furious: Tokyo Drift", year: 2006, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/70044885", note: "Directed by Justin Lin · IMDb 6.1" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "War Room", year: 2015, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/80044538", note: "Directed by Alex Kendrick · IMDb 6.5" },
     { title: "The Holiday", year: 2006, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70045854", note: "Directed by Nancy Meyers · IMDb 7" },
     { title: "Elysium", year: 2013, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70251536", note: "Directed by Neill Blomkamp · IMDb 6.6" },
-    { title: "The Amazing Spider-Man", year: 2012, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/70208599", note: "Directed by Marc Webb · IMDb 7" },
   ],
 };
 
