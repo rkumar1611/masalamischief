@@ -1301,8 +1301,10 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-04",
+  checked: "2026-12-05",
   items: [
+    { title: "Project Hail Mary", year: 2026, lang: "English", app: "Prime Video", added: "2026-12-05", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.414eb1af-ee27-476c-bc46-bedd48595f59", note: "Directed by Christopher Miller  · IMDb 8.2" },
+    { title: "Marauders", year: 2016, lang: "English", app: "Prime Video", added: "2026-12-05", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.b8e71550-c9ca-40e6-9017-da31cd734891", note: "Directed by Steven C. Miller · IMDb 5.5" },
     { title: "Adiyae!", year: 2023, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/adiyae-1000242026", note: "Directed by Vignesh Karthick · IMDb 6.3" },
     { title: "Nenjuku Needhi", year: 2022, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/nenjuku-needhi-1000176047", note: "Directed by Arunraja Kamaraj · IMDb 7.1" },
     { title: "Por Thozhil", year: 2023, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/por-thozhil-1000231232", note: "Directed by Vignesh Raja · IMDb 8" },
@@ -1315,8 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Fast Five", year: 2011, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/70157102", note: "Directed by Justin Lin · IMDb 7.3" },
     { title: "The Fast and the Furious: Tokyo Drift", year: 2006, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/70044885", note: "Directed by Justin Lin · IMDb 6.1" },
     { title: "The Fate of the Furious", year: 2017, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/80150243", note: "Directed by F. Gary Gray · IMDb 6.6" },
-    { title: "Fast & Furious Presents: Hobbs & Shaw", year: 2019, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/81073022", note: "Directed by David Leitch · IMDb 6.4" },
-    { title: "War Room", year: 2015, lang: "English", app: "Netflix", added: "2026-12-02", url: "https://www.netflix.com/title/80044538", note: "Directed by Alex Kendrick · IMDb 6.5" },
   ],
 };
 
