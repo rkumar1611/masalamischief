@@ -1303,6 +1303,12 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-05",
   items: [
+    { title: "Pitch Black", year: 2000, lang: "English", app: "Netflix", added: "2026-12-05", url: "https://www.netflix.com/title/60000414", note: "Directed by David Twohy · IMDb 7" },
+    { title: "300: Rise of an Empire", year: 2014, lang: "English", app: "Netflix", added: "2026-12-05", url: "https://www.netflix.com/title/70269488", note: "Directed by Noam Murro · IMDb 6.2" },
+    { title: "300", year: 2007, lang: "English", app: "Netflix", added: "2026-12-05", url: "https://www.netflix.com/title/70056440", note: "Directed by Zack Snyder · IMDb 7.6" },
+    { title: "Chaaver", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-05", url: "https://www.sonyliv.com/movies/chaaver-1000253151", note: "Directed by Tinu Pappachan · IMDb 6.2" },
+    { title: "Fullmetal Alchemist the Movie: Conqueror of Shamballa", year: 2005, app: "SonyLIV", added: "2026-12-05", url: "https://www.sonyliv.com/movies/fullmetal-alchemist-the-conqueror-of-shamballa-1090530457", note: "Directed by Seiji Mizushima · IMDb 7.3" },
+    { title: "Lage Raho Munna Bhai", year: 2006, lang: "Hindi", app: "JioHotstar", added: "2026-12-05", url: "https://www.hotstar.com/in/movies/lage-raho-munna-bhai/1271727351", note: "Directed by Rajkumar Hirani · IMDb 8" },
     { title: "Project Hail Mary", year: 2026, lang: "English", app: "Prime Video", added: "2026-12-05", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.414eb1af-ee27-476c-bc46-bedd48595f59", note: "Directed by Christopher Miller  · IMDb 8.2" },
     { title: "Marauders", year: 2016, lang: "English", app: "Prime Video", added: "2026-12-05", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.b8e71550-c9ca-40e6-9017-da31cd734891", note: "Directed by Steven C. Miller · IMDb 5.5" },
     { title: "Adiyae!", year: 2023, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/adiyae-1000242026", note: "Directed by Vignesh Karthick · IMDb 6.3" },
@@ -1311,12 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Adiyae!", year: 2023, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/adiyae-1000242024", note: "Directed by Vignesh Karthick · IMDb 6.3" },
     { title: "Vaazhl", year: 2021, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/vaazhl-1000126114", note: "Directed by Arun Prabu Purushothaman · IMDb 6.7" },
     { title: "Cobra", year: 2022, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/cobra-1000190442", note: "Directed by R. Ajay Gnanamuthu · IMDb 5.9" },
-    { title: "Nenjuku Needhi", year: 2022, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/nenjuku-needhi-1000176017", note: "Directed by Arunraja Kamaraj · IMDb 7.1" },
-    { title: "Going in Style", year: 2017, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/80089006", note: "Directed by Zach Braff · IMDb 6.6" },
-    { title: "Mission: Impossible - The Final Reckoning", year: 2025, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/81610575", note: "Directed by Christopher McQuarrie · IMDb 7.1" },
-    { title: "Fast Five", year: 2011, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/70157102", note: "Directed by Justin Lin · IMDb 7.3" },
-    { title: "The Fast and the Furious: Tokyo Drift", year: 2006, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/70044885", note: "Directed by Justin Lin · IMDb 6.1" },
-    { title: "The Fate of the Furious", year: 2017, lang: "English", app: "Netflix", added: "2026-12-03", url: "https://www.netflix.com/title/80150243", note: "Directed by F. Gary Gray · IMDb 6.6" },
   ],
 };
 
