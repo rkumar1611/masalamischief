@@ -1301,8 +1301,12 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-05",
+  checked: "2026-12-06",
   items: [
+    { title: "Stalin", year: 2006, lang: "Telugu", app: "Netflix", added: "2026-12-06", url: "https://www.netflix.com/title/83637555", note: "Directed by A.R. Murugadoss · IMDb 6.1" },
+    { title: "Madhuram", year: 2021, lang: "Malayalam", app: "SonyLIV", added: "2026-12-06", url: "https://www.sonyliv.com/movies/madhuram-1000151480", note: "Directed by Ahammed Khabeer · IMDb 7.6" },
+    { title: "The Secret Life of Pets 2", year: 2019, lang: "English", app: "ZEE5", added: "2026-12-06", url: "https://www.zee5.com/movies/details/the-secret-life-of-pets-2/0-0-1z51119041", note: "Directed by Chris Renaud · IMDb 6.4", kids: true },
+    { title: "Rocky Balboa", year: 2006, lang: "English", app: "Prime Video", added: "2026-12-06", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.b75a1069-a0d0-47d1-a04d-c4dad4e620d9", note: "Directed by Sylvester Stallone · IMDb 7.1" },
     { title: "Pitch Black", year: 2000, lang: "English", app: "Netflix", added: "2026-12-05", url: "https://www.netflix.com/title/60000414", note: "Directed by David Twohy · IMDb 7" },
     { title: "300: Rise of an Empire", year: 2014, lang: "English", app: "Netflix", added: "2026-12-05", url: "https://www.netflix.com/title/70269488", note: "Directed by Noam Murro · IMDb 6.2" },
     { title: "300", year: 2007, lang: "English", app: "Netflix", added: "2026-12-05", url: "https://www.netflix.com/title/70056440", note: "Directed by Zack Snyder · IMDb 7.6" },
@@ -1313,10 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Marauders", year: 2016, lang: "English", app: "Prime Video", added: "2026-12-05", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.b8e71550-c9ca-40e6-9017-da31cd734891", note: "Directed by Steven C. Miller · IMDb 5.5" },
     { title: "Adiyae!", year: 2023, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/adiyae-1000242026", note: "Directed by Vignesh Karthick · IMDb 6.3" },
     { title: "Nenjuku Needhi", year: 2022, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/nenjuku-needhi-1000176047", note: "Directed by Arunraja Kamaraj · IMDb 7.1" },
-    { title: "Por Thozhil", year: 2023, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/por-thozhil-1000231232", note: "Directed by Vignesh Raja · IMDb 8" },
-    { title: "Adiyae!", year: 2023, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/adiyae-1000242024", note: "Directed by Vignesh Karthick · IMDb 6.3" },
-    { title: "Vaazhl", year: 2021, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/vaazhl-1000126114", note: "Directed by Arun Prabu Purushothaman · IMDb 6.7" },
-    { title: "Cobra", year: 2022, lang: "Tamil", app: "SonyLIV", added: "2026-12-04", url: "https://www.sonyliv.com/movies/cobra-1000190442", note: "Directed by R. Ajay Gnanamuthu · IMDb 5.9" },
   ],
 };
 
