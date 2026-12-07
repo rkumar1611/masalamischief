@@ -1301,8 +1301,9 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-06",
+  checked: "2026-12-07",
   items: [
+    { title: "Here Comes the Boom", year: 2012, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/70217915", note: "Directed by Frank Coraci · IMDb 6.4" },
     { title: "Madhuram", year: 2021, lang: "Malayalam", app: "SonyLIV", added: "2026-12-06", url: "https://www.sonyliv.com/movies/madhuram-1000151540", note: "Directed by Ahammed Khabeer · IMDb 7.6" },
     { title: "Along with the Gods: The Two Worlds", year: 2017, lang: "Korean", app: "Netflix", added: "2026-12-06", url: "https://www.netflix.com/title/80214451", note: "Directed by Kim Yong-hwa · IMDb 7.2" },
     { title: "Along with the Gods: The Last 49 Days", year: 2018, lang: "Korean", app: "Netflix", added: "2026-12-06", url: "https://www.netflix.com/title/81017092", note: "Directed by Kim Yong-hwa · IMDb 7.1" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Chaaver", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-05", url: "https://www.sonyliv.com/movies/chaaver-1000253151", note: "Directed by Tinu Pappachan · IMDb 6.2" },
     { title: "Fullmetal Alchemist the Movie: Conqueror of Shamballa", year: 2005, app: "SonyLIV", added: "2026-12-05", url: "https://www.sonyliv.com/movies/fullmetal-alchemist-the-conqueror-of-shamballa-1090530457", note: "Directed by Seiji Mizushima · IMDb 7.3" },
     { title: "Lage Raho Munna Bhai", year: 2006, lang: "Hindi", app: "JioHotstar", added: "2026-12-05", url: "https://www.hotstar.com/in/movies/lage-raho-munna-bhai/1271727351", note: "Directed by Rajkumar Hirani · IMDb 8" },
-    { title: "Project Hail Mary", year: 2026, lang: "English", app: "Prime Video", added: "2026-12-05", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.414eb1af-ee27-476c-bc46-bedd48595f59", note: "Directed by Christopher Miller  · IMDb 8.2" },
   ],
 };
 
