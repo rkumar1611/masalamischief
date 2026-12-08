@@ -1303,6 +1303,9 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-07",
   items: [
+    { title: "The Angry Birds Movie 2", year: 2019, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/81073593", note: "Directed by Thurop Van Orman · IMDb 6.4", kids: true },
+    { title: "Under the Shadow", year: 2016, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/80096786", note: "Directed by Babak Anvari · IMDb 6.8" },
+    { title: "Tammy", year: 2014, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/70299903", note: "Directed by Ben Falcone · IMDb 4.9" },
     { title: "Here Comes the Boom", year: 2012, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/70217915", note: "Directed by Frank Coraci · IMDb 6.4" },
     { title: "Madhuram", year: 2021, lang: "Malayalam", app: "SonyLIV", added: "2026-12-06", url: "https://www.sonyliv.com/movies/madhuram-1000151540", note: "Directed by Ahammed Khabeer · IMDb 7.6" },
     { title: "Along with the Gods: The Two Worlds", year: 2017, lang: "Korean", app: "Netflix", added: "2026-12-06", url: "https://www.netflix.com/title/80214451", note: "Directed by Kim Yong-hwa · IMDb 7.2" },
@@ -1314,9 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Pitch Black", year: 2000, lang: "English", app: "Netflix", added: "2026-12-05", url: "https://www.netflix.com/title/60000414", note: "Directed by David Twohy · IMDb 7" },
     { title: "300: Rise of an Empire", year: 2014, lang: "English", app: "Netflix", added: "2026-12-05", url: "https://www.netflix.com/title/70269488", note: "Directed by Noam Murro · IMDb 6.2" },
     { title: "300", year: 2007, lang: "English", app: "Netflix", added: "2026-12-05", url: "https://www.netflix.com/title/70056440", note: "Directed by Zack Snyder · IMDb 7.6" },
-    { title: "Chaaver", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-05", url: "https://www.sonyliv.com/movies/chaaver-1000253151", note: "Directed by Tinu Pappachan · IMDb 6.2" },
-    { title: "Fullmetal Alchemist the Movie: Conqueror of Shamballa", year: 2005, app: "SonyLIV", added: "2026-12-05", url: "https://www.sonyliv.com/movies/fullmetal-alchemist-the-conqueror-of-shamballa-1090530457", note: "Directed by Seiji Mizushima · IMDb 7.3" },
-    { title: "Lage Raho Munna Bhai", year: 2006, lang: "Hindi", app: "JioHotstar", added: "2026-12-05", url: "https://www.hotstar.com/in/movies/lage-raho-munna-bhai/1271727351", note: "Directed by Rajkumar Hirani · IMDb 8" },
   ],
 };
 
