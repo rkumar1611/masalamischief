@@ -1301,8 +1301,9 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-07",
+  checked: "2026-12-08",
   items: [
+    { title: "Premalu", year: 2024, lang: "Malayalam", app: "JioHotstar", added: "2026-12-08", url: "https://www.hotstar.com/in/movies/premalu/1271295279", note: "Directed by Girish A D · IMDb 7.8" },
     { title: "The Angry Birds Movie 2", year: 2019, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/81073593", note: "Directed by Thurop Van Orman · IMDb 6.4", kids: true },
     { title: "Under the Shadow", year: 2016, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/80096786", note: "Directed by Babak Anvari · IMDb 6.8" },
     { title: "Tammy", year: 2014, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/70299903", note: "Directed by Ben Falcone · IMDb 4.9" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Rocky Balboa", year: 2006, lang: "English", app: "Prime Video", added: "2026-12-06", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.b75a1069-a0d0-47d1-a04d-c4dad4e620d9", note: "Directed by Sylvester Stallone · IMDb 7.1" },
     { title: "Pitch Black", year: 2000, lang: "English", app: "Netflix", added: "2026-12-05", url: "https://www.netflix.com/title/60000414", note: "Directed by David Twohy · IMDb 7" },
     { title: "300: Rise of an Empire", year: 2014, lang: "English", app: "Netflix", added: "2026-12-05", url: "https://www.netflix.com/title/70269488", note: "Directed by Noam Murro · IMDb 6.2" },
-    { title: "300", year: 2007, lang: "English", app: "Netflix", added: "2026-12-05", url: "https://www.netflix.com/title/70056440", note: "Directed by Zack Snyder · IMDb 7.6" },
   ],
 };
 
