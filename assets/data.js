@@ -1303,6 +1303,11 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-09",
   items: [
+    { title: "Anaconda", year: 1997, lang: "English", app: "JioHotstar", added: "2026-12-09", url: "https://www.hotstar.com/in/movies/anaconda/1271727878", note: "Directed by Luis Llosa · IMDb 5" },
+    { title: "Karan Arjun", year: 1995, lang: "Hindi", app: "JioHotstar", added: "2026-12-09", url: "https://www.hotstar.com/in/movies/karan-arjun/1271729703", note: "Directed by Rakesh Roshan · IMDb 6.8" },
+    { title: "After", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.3a3b831d-d944-4118-b08c-e204b49ee7e2", note: "Directed by Jenny Gage · IMDb 5.3" },
+    { title: "Better Man", year: 2024, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.96ebfaa9-9050-440a-990d-d89c2bb044f9", note: "Directed by Michael Gracey · IMDb 7.5" },
+    { title: "No Country for Old Men", year: 2007, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.1ce39a7a-5b71-4242-a383-80df062f66b1", note: "Directed by Ethan Coen  · IMDb 8.2" },
     { title: "Guns Akimbo", year: 2020, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.406a4804-6baa-45c2-b465-d427ada0a1ff", note: "Directed by Jason Lei Howden · IMDb 6.3" },
     { title: "Raju Gari Gadhi 2", year: 2017, lang: "Telugu", app: "Netflix", added: "2026-12-08", url: "https://www.netflix.com/title/83345047", note: "Directed by Ohmkar · IMDb 5.3" },
     { title: "Premalu", year: 2024, lang: "Malayalam", app: "JioHotstar", added: "2026-12-08", url: "https://www.hotstar.com/in/movies/premalu/1271295279", note: "Directed by Girish A D · IMDb 7.8" },
@@ -1312,11 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Here Comes the Boom", year: 2012, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/70217915", note: "Directed by Frank Coraci · IMDb 6.4" },
     { title: "Madhuram", year: 2021, lang: "Malayalam", app: "SonyLIV", added: "2026-12-06", url: "https://www.sonyliv.com/movies/madhuram-1000151540", note: "Directed by Ahammed Khabeer · IMDb 7.6" },
     { title: "Along with the Gods: The Two Worlds", year: 2017, lang: "Korean", app: "Netflix", added: "2026-12-06", url: "https://www.netflix.com/title/80214451", note: "Directed by Kim Yong-hwa · IMDb 7.2" },
-    { title: "Along with the Gods: The Last 49 Days", year: 2018, lang: "Korean", app: "Netflix", added: "2026-12-06", url: "https://www.netflix.com/title/81017092", note: "Directed by Kim Yong-hwa · IMDb 7.1" },
-    { title: "Stalin", year: 2006, lang: "Telugu", app: "Netflix", added: "2026-12-06", url: "https://www.netflix.com/title/83637555", note: "Directed by A.R. Murugadoss · IMDb 6.1" },
-    { title: "Madhuram", year: 2021, lang: "Malayalam", app: "SonyLIV", added: "2026-12-06", url: "https://www.sonyliv.com/movies/madhuram-1000151480", note: "Directed by Ahammed Khabeer · IMDb 7.6" },
-    { title: "The Secret Life of Pets 2", year: 2019, lang: "English", app: "ZEE5", added: "2026-12-06", url: "https://www.zee5.com/movies/details/the-secret-life-of-pets-2/0-0-1z51119041", note: "Directed by Chris Renaud · IMDb 6.4", kids: true },
-    { title: "Rocky Balboa", year: 2006, lang: "English", app: "Prime Video", added: "2026-12-06", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.b75a1069-a0d0-47d1-a04d-c4dad4e620d9", note: "Directed by Sylvester Stallone · IMDb 7.1" },
   ],
 };
 
