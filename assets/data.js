@@ -1301,22 +1301,22 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-09",
+  checked: "2026-12-10",
   items: [
+    { title: "The Curious Case of Benjamin Button", year: 2008, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/70100380", note: "Directed by David Fincher · IMDb 7.8" },
+    { title: "Fired Up!", year: 2009, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/70112444", note: "Directed by Will Gluck · IMDb 6.1" },
+    { title: "Argo", year: 2012, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/70231922", note: "Directed by Ben Affleck · IMDb 7.7" },
+    { title: "Krampus", year: 2015, lang: "English", app: "Netflix", added: "2026-12-09", url: "https://www.netflix.com/title/80059328", note: "Directed by Michael Dougherty · IMDb 6.2" },
+    { title: "The Town", year: 2010, lang: "English", app: "Netflix", added: "2026-12-09", url: "https://www.netflix.com/title/70127227", note: "Directed by Ben Affleck · IMDb 7.5" },
+    { title: "Journey 2: The Mysterious Island", year: 2012, lang: "English", app: "Netflix", added: "2026-12-09", url: "https://www.netflix.com/title/70178621", note: "Directed by Brad Peyton · IMDb 5.7", kids: true },
+    { title: "Journey to the Center of the Earth", year: 2008, lang: "English", app: "Netflix", added: "2026-12-09", url: "https://www.netflix.com/title/70097578", note: "Directed by Eric Brevig · IMDb 5.8", kids: true },
+    { title: "The Matrix Resurrections", year: 2021, lang: "English", app: "Netflix", added: "2026-12-09", url: "https://www.netflix.com/title/81475316", note: "Directed by Lana Wachowski · IMDb 5.6" },
     { title: "Anaconda", year: 1997, lang: "English", app: "JioHotstar", added: "2026-12-09", url: "https://www.hotstar.com/in/movies/anaconda/1271727878", note: "Directed by Luis Llosa · IMDb 5" },
     { title: "Karan Arjun", year: 1995, lang: "Hindi", app: "JioHotstar", added: "2026-12-09", url: "https://www.hotstar.com/in/movies/karan-arjun/1271729703", note: "Directed by Rakesh Roshan · IMDb 6.8" },
     { title: "After", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.3a3b831d-d944-4118-b08c-e204b49ee7e2", note: "Directed by Jenny Gage · IMDb 5.3" },
     { title: "Better Man", year: 2024, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.96ebfaa9-9050-440a-990d-d89c2bb044f9", note: "Directed by Michael Gracey · IMDb 7.5" },
     { title: "No Country for Old Men", year: 2007, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.1ce39a7a-5b71-4242-a383-80df062f66b1", note: "Directed by Ethan Coen  · IMDb 8.2" },
     { title: "Guns Akimbo", year: 2020, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.406a4804-6baa-45c2-b465-d427ada0a1ff", note: "Directed by Jason Lei Howden · IMDb 6.3" },
-    { title: "Raju Gari Gadhi 2", year: 2017, lang: "Telugu", app: "Netflix", added: "2026-12-08", url: "https://www.netflix.com/title/83345047", note: "Directed by Ohmkar · IMDb 5.3" },
-    { title: "Premalu", year: 2024, lang: "Malayalam", app: "JioHotstar", added: "2026-12-08", url: "https://www.hotstar.com/in/movies/premalu/1271295279", note: "Directed by Girish A D · IMDb 7.8" },
-    { title: "The Angry Birds Movie 2", year: 2019, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/81073593", note: "Directed by Thurop Van Orman · IMDb 6.4", kids: true },
-    { title: "Under the Shadow", year: 2016, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/80096786", note: "Directed by Babak Anvari · IMDb 6.8" },
-    { title: "Tammy", year: 2014, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/70299903", note: "Directed by Ben Falcone · IMDb 4.9" },
-    { title: "Here Comes the Boom", year: 2012, lang: "English", app: "Netflix", added: "2026-12-07", url: "https://www.netflix.com/title/70217915", note: "Directed by Frank Coraci · IMDb 6.4" },
-    { title: "Madhuram", year: 2021, lang: "Malayalam", app: "SonyLIV", added: "2026-12-06", url: "https://www.sonyliv.com/movies/madhuram-1000151540", note: "Directed by Ahammed Khabeer · IMDb 7.6" },
-    { title: "Along with the Gods: The Two Worlds", year: 2017, lang: "Korean", app: "Netflix", added: "2026-12-06", url: "https://www.netflix.com/title/80214451", note: "Directed by Kim Yong-hwa · IMDb 7.2" },
   ],
 };
 
