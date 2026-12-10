@@ -1303,6 +1303,9 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-10",
   items: [
+    { title: "Need for Speed", year: 2014, lang: "English", app: "JioHotstar", added: "2026-12-10", url: "https://www.hotstar.com/in/movies/need-for-speed/1271729859", note: "Directed by Scott Waugh · IMDb 6.4" },
+    { title: "Parineeta", year: 2005, lang: "Hindi", app: "JioHotstar", added: "2026-12-10", url: "https://www.hotstar.com/in/movies/parineeta/1271729488", note: "Directed by Pradeep Sarkar · IMDb 7.2" },
+    { title: "The Constable", year: 2025, app: "JioHotstar", added: "2026-12-10", url: "https://www.hotstar.com/in/movies/constable/1271730357", note: "IMDb 4.7" },
     { title: "The Curious Case of Benjamin Button", year: 2008, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/70100380", note: "Directed by David Fincher · IMDb 7.8" },
     { title: "Fired Up!", year: 2009, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/70112444", note: "Directed by Will Gluck · IMDb 6.1" },
     { title: "Argo", year: 2012, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/70231922", note: "Directed by Ben Affleck · IMDb 7.7" },
@@ -1314,9 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Anaconda", year: 1997, lang: "English", app: "JioHotstar", added: "2026-12-09", url: "https://www.hotstar.com/in/movies/anaconda/1271727878", note: "Directed by Luis Llosa · IMDb 5" },
     { title: "Karan Arjun", year: 1995, lang: "Hindi", app: "JioHotstar", added: "2026-12-09", url: "https://www.hotstar.com/in/movies/karan-arjun/1271729703", note: "Directed by Rakesh Roshan · IMDb 6.8" },
     { title: "After", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.3a3b831d-d944-4118-b08c-e204b49ee7e2", note: "Directed by Jenny Gage · IMDb 5.3" },
-    { title: "Better Man", year: 2024, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.96ebfaa9-9050-440a-990d-d89c2bb044f9", note: "Directed by Michael Gracey · IMDb 7.5" },
-    { title: "No Country for Old Men", year: 2007, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.1ce39a7a-5b71-4242-a383-80df062f66b1", note: "Directed by Ethan Coen  · IMDb 8.2" },
-    { title: "Guns Akimbo", year: 2020, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.406a4804-6baa-45c2-b465-d427ada0a1ff", note: "Directed by Jason Lei Howden · IMDb 6.3" },
   ],
 };
 
