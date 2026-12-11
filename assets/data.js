@@ -1301,8 +1301,15 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-10",
+  checked: "2026-12-11",
   items: [
+    { title: "The Last Emperor", year: 1987, lang: "English", app: "Prime Video", added: "2026-12-11", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.e9062d8d-fadc-49ef-9ad3-ab2edada3d41", note: "Directed by Bernardo Bertolucci · IMDb 7.7" },
+    { title: "Last Christmas", year: 2019, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/81115192", note: "Directed by Paul Feig · IMDb 6.5" },
+    { title: "John Doe", year: 2026, lang: "Tamil", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/83156323", note: "Directed by Madhumita · IMDb 8.9" },
+    { title: "Donga Naa Koduku", year: 2026, app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/82811453", note: "IMDb 9.2" },
+    { title: "Caught Stealing", year: 2025, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/83077843", note: "Directed by Darren Aronofsky · IMDb 6.8" },
+    { title: "Superman", year: 2025, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/83077833", note: "Directed by James Gunn · IMDb 7" },
+    { title: "First Man", year: 2018, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/80991403", note: "Directed by Damien Chazelle · IMDb 7.3" },
     { title: "Need for Speed", year: 2014, lang: "English", app: "JioHotstar", added: "2026-12-10", url: "https://www.hotstar.com/in/movies/need-for-speed/1271729859", note: "Directed by Scott Waugh · IMDb 6.4" },
     { title: "Parineeta", year: 2005, lang: "Hindi", app: "JioHotstar", added: "2026-12-10", url: "https://www.hotstar.com/in/movies/parineeta/1271729488", note: "Directed by Pradeep Sarkar · IMDb 7.2" },
     { title: "The Constable", year: 2025, app: "JioHotstar", added: "2026-12-10", url: "https://www.hotstar.com/in/movies/constable/1271730357", note: "IMDb 4.7" },
@@ -1310,13 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Fired Up!", year: 2009, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/70112444", note: "Directed by Will Gluck · IMDb 6.1" },
     { title: "Argo", year: 2012, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/70231922", note: "Directed by Ben Affleck · IMDb 7.7" },
     { title: "Krampus", year: 2015, lang: "English", app: "Netflix", added: "2026-12-09", url: "https://www.netflix.com/title/80059328", note: "Directed by Michael Dougherty · IMDb 6.2" },
-    { title: "The Town", year: 2010, lang: "English", app: "Netflix", added: "2026-12-09", url: "https://www.netflix.com/title/70127227", note: "Directed by Ben Affleck · IMDb 7.5" },
-    { title: "Journey 2: The Mysterious Island", year: 2012, lang: "English", app: "Netflix", added: "2026-12-09", url: "https://www.netflix.com/title/70178621", note: "Directed by Brad Peyton · IMDb 5.7", kids: true },
-    { title: "Journey to the Center of the Earth", year: 2008, lang: "English", app: "Netflix", added: "2026-12-09", url: "https://www.netflix.com/title/70097578", note: "Directed by Eric Brevig · IMDb 5.8", kids: true },
-    { title: "The Matrix Resurrections", year: 2021, lang: "English", app: "Netflix", added: "2026-12-09", url: "https://www.netflix.com/title/81475316", note: "Directed by Lana Wachowski · IMDb 5.6" },
-    { title: "Anaconda", year: 1997, lang: "English", app: "JioHotstar", added: "2026-12-09", url: "https://www.hotstar.com/in/movies/anaconda/1271727878", note: "Directed by Luis Llosa · IMDb 5" },
-    { title: "Karan Arjun", year: 1995, lang: "Hindi", app: "JioHotstar", added: "2026-12-09", url: "https://www.hotstar.com/in/movies/karan-arjun/1271729703", note: "Directed by Rakesh Roshan · IMDb 6.8" },
-    { title: "After", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-09", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.3a3b831d-d944-4118-b08c-e204b49ee7e2", note: "Directed by Jenny Gage · IMDb 5.3" },
   ],
 };
 
