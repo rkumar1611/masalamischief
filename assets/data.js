@@ -1303,6 +1303,7 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-12",
   items: [
+    { title: "Runner Runner", year: 2013, lang: "English", app: "Netflix", added: "2026-12-12", url: "https://www.netflix.com/title/70273613", note: "Directed by Brad Furman · IMDb 5.6" },
     { title: "Underworld: Rise of the Lycans", year: 2009, lang: "English", app: "JioHotstar", added: "2026-12-12", url: "https://www.hotstar.com/in/movies/underworld-rise-of-the-lycans/1271727639", note: "Directed by Patrick Tatopoulos · IMDb 6.5" },
     { title: "Secret of Kalinga", year: 2026, lang: "Malayalam", app: "JioHotstar", added: "2026-12-12", url: "https://www.hotstar.com/in/movies/secret-of-kalinga/1271730194", note: "IMDb 4.5" },
     { title: "A Charlie Brown Christmas", year: 1965, lang: "English", app: "Prime Video", added: "2026-12-12", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.7a580716-1c88-4cd4-952c-11905e20672e", note: "Directed by Bill Melendez · IMDb 8.3", kids: true },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Need for Speed", year: 2014, lang: "English", app: "JioHotstar", added: "2026-12-10", url: "https://www.hotstar.com/in/movies/need-for-speed/1271729859", note: "Directed by Scott Waugh · IMDb 6.4" },
     { title: "Parineeta", year: 2005, lang: "Hindi", app: "JioHotstar", added: "2026-12-10", url: "https://www.hotstar.com/in/movies/parineeta/1271729488", note: "Directed by Pradeep Sarkar · IMDb 7.2" },
     { title: "The Constable", year: 2025, app: "JioHotstar", added: "2026-12-10", url: "https://www.hotstar.com/in/movies/constable/1271730357", note: "IMDb 4.7" },
-    { title: "The Curious Case of Benjamin Button", year: 2008, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/70100380", note: "Directed by David Fincher · IMDb 7.8" },
   ],
 };
 
