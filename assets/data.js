@@ -1301,8 +1301,9 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-11",
+  checked: "2026-12-12",
   items: [
+    { title: "A Charlie Brown Christmas", year: 1965, lang: "English", app: "Prime Video", added: "2026-12-12", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.7a580716-1c88-4cd4-952c-11905e20672e", note: "Directed by Bill Melendez · IMDb 8.3", kids: true },
     { title: "The Last Emperor", year: 1987, lang: "English", app: "Prime Video", added: "2026-12-11", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.e9062d8d-fadc-49ef-9ad3-ab2edada3d41", note: "Directed by Bernardo Bertolucci · IMDb 7.7" },
     { title: "Last Christmas", year: 2019, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/81115192", note: "Directed by Paul Feig · IMDb 6.5" },
     { title: "John Doe", year: 2026, lang: "Tamil", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/83156323", note: "Directed by Madhumita · IMDb 8.9" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "The Curious Case of Benjamin Button", year: 2008, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/70100380", note: "Directed by David Fincher · IMDb 7.8" },
     { title: "Fired Up!", year: 2009, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/70112444", note: "Directed by Will Gluck · IMDb 6.1" },
     { title: "Argo", year: 2012, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/70231922", note: "Directed by Ben Affleck · IMDb 7.7" },
-    { title: "Krampus", year: 2015, lang: "English", app: "Netflix", added: "2026-12-09", url: "https://www.netflix.com/title/80059328", note: "Directed by Michael Dougherty · IMDb 6.2" },
   ],
 };
 
