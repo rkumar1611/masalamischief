@@ -1301,8 +1301,11 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-12",
+  checked: "2026-12-13",
   items: [
+    { title: "Devil in a Blue Dress", year: 1995, lang: "English", app: "Netflix", added: "2026-12-13", url: "https://www.netflix.com/title/439423", note: "Directed by Carl Franklin · IMDb 6.8" },
+    { title: "Mad Max: Fury Road", year: 2015, lang: "English", app: "Netflix", added: "2026-12-13", url: "https://www.netflix.com/title/80025919", note: "Directed by George Miller · IMDb 8.1" },
+    { title: "Enemy", year: 2021, lang: "Tamil", app: "SonyLIV", added: "2026-12-13", url: "https://www.sonyliv.com/movies/enemy-1000161148", note: "Directed by Anand Shankar · IMDb 6.1" },
     { title: "Maarrich", year: 2022, lang: "Hindi", app: "JioHotstar", added: "2026-12-12", url: "https://www.hotstar.com/in/movies/maarrich/1271729601", note: "Directed by Dhruv Lather · IMDb 6.2" },
     { title: "Runner Runner", year: 2013, lang: "English", app: "Netflix", added: "2026-12-12", url: "https://www.netflix.com/title/70273613", note: "Directed by Brad Furman · IMDb 5.6" },
     { title: "Underworld: Rise of the Lycans", year: 2009, lang: "English", app: "JioHotstar", added: "2026-12-12", url: "https://www.hotstar.com/in/movies/underworld-rise-of-the-lycans/1271727639", note: "Directed by Patrick Tatopoulos · IMDb 6.5" },
@@ -1314,9 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Donga Naa Koduku", year: 2026, app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/82811453", note: "IMDb 9.2" },
     { title: "Caught Stealing", year: 2025, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/83077843", note: "Directed by Darren Aronofsky · IMDb 6.8" },
     { title: "Superman", year: 2025, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/83077833", note: "Directed by James Gunn · IMDb 7" },
-    { title: "First Man", year: 2018, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/80991403", note: "Directed by Damien Chazelle · IMDb 7.3" },
-    { title: "Need for Speed", year: 2014, lang: "English", app: "JioHotstar", added: "2026-12-10", url: "https://www.hotstar.com/in/movies/need-for-speed/1271729859", note: "Directed by Scott Waugh · IMDb 6.4" },
-    { title: "Parineeta", year: 2005, lang: "Hindi", app: "JioHotstar", added: "2026-12-10", url: "https://www.hotstar.com/in/movies/parineeta/1271729488", note: "Directed by Pradeep Sarkar · IMDb 7.2" },
   ],
 };
 
