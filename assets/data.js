@@ -1301,8 +1301,9 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-13",
+  checked: "2026-12-14",
   items: [
+    { title: "Dumb Money", year: 2023, lang: "English", app: "Netflix", added: "2026-12-14", url: "https://www.netflix.com/title/81725549", note: "Directed by Craig Gillespie · IMDb 6.8" },
     { title: "Platoon", year: 1986, lang: "English", app: "Prime Video", added: "2026-12-13", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.2d1eafbf-daab-41d8-8197-f56aa62be253", note: "Directed by Oliver Stone · IMDb 8" },
     { title: "Devil in a Blue Dress", year: 1995, lang: "English", app: "Netflix", added: "2026-12-13", url: "https://www.netflix.com/title/439423", note: "Directed by Carl Franklin · IMDb 6.8" },
     { title: "Mad Max: Fury Road", year: 2015, lang: "English", app: "Netflix", added: "2026-12-13", url: "https://www.netflix.com/title/80025919", note: "Directed by George Miller · IMDb 8.1" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Last Christmas", year: 2019, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/81115192", note: "Directed by Paul Feig · IMDb 6.5" },
     { title: "John Doe", year: 2026, lang: "Tamil", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/83156323", note: "Directed by Madhumita · IMDb 8.9" },
     { title: "Donga Naa Koduku", year: 2026, app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/82811453", note: "IMDb 9.2" },
-    { title: "Caught Stealing", year: 2025, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/83077843", note: "Directed by Darren Aronofsky · IMDb 6.8" },
   ],
 };
 
