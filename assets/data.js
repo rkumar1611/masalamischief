@@ -1301,8 +1301,9 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-14",
+  checked: "2026-12-15",
   items: [
+    { title: "Ice Cream Man", year: 2026, lang: "English", app: "Prime Video", added: "2026-12-15", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.35aab73e-2433-42b0-a831-e55170d1fb4d", note: "Directed by Eli Roth · IMDb 4.1" },
     { title: "Dumb Money", year: 2023, lang: "English", app: "Netflix", added: "2026-12-14", url: "https://www.netflix.com/title/81725549", note: "Directed by Craig Gillespie · IMDb 6.8" },
     { title: "Platoon", year: 1986, lang: "English", app: "Prime Video", added: "2026-12-13", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.2d1eafbf-daab-41d8-8197-f56aa62be253", note: "Directed by Oliver Stone · IMDb 8" },
     { title: "Devil in a Blue Dress", year: 1995, lang: "English", app: "Netflix", added: "2026-12-13", url: "https://www.netflix.com/title/439423", note: "Directed by Carl Franklin · IMDb 6.8" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "The Last Emperor", year: 1987, lang: "English", app: "Prime Video", added: "2026-12-11", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.e9062d8d-fadc-49ef-9ad3-ab2edada3d41", note: "Directed by Bernardo Bertolucci · IMDb 7.7" },
     { title: "Last Christmas", year: 2019, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/81115192", note: "Directed by Paul Feig · IMDb 6.5" },
     { title: "John Doe", year: 2026, lang: "Tamil", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/83156323", note: "Directed by Madhumita · IMDb 8.9" },
-    { title: "Donga Naa Koduku", year: 2026, app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/82811453", note: "IMDb 9.2" },
   ],
 };
 
