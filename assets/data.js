@@ -1303,20 +1303,20 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-15",
   items: [
+    { title: "A History of Violence", year: 2005, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/70032597", note: "Directed by David Cronenberg · IMDb 7.4" },
+    { title: "The Intern", year: 2015, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/80047616", note: "Directed by Nancy Meyers · IMDb 7.1" },
+    { title: "Silenced", year: 2011, lang: "Korean", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/70241118", note: "Directed by Hwang Dong-hyuk · IMDb 8" },
+    { title: "Barbarian", year: 2022, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/81622499", note: "Directed by Zach Cregger · IMDb 7" },
+    { title: "Short Circuit 2", year: 1988, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/60020895", note: "Directed by Kenneth Johnson · IMDb 5.8", kids: true },
+    { title: "The 5th Wave", year: 2016, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/80067831", note: "Directed by J Blakeson · IMDb 5.2" },
+    { title: "Hall Pass", year: 2011, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/70140914", note: "Directed by Peter Farrelly  · IMDb 5.9" },
+    { title: "Miraculous World: New York, United HeroeZ", year: 2020, app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/81754915", note: "Directed by Thomas Astruc · IMDb 7.2", kids: true },
     { title: "Ice Cream Man", year: 2026, lang: "English", app: "Prime Video", added: "2026-12-15", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.35aab73e-2433-42b0-a831-e55170d1fb4d", note: "Directed by Eli Roth · IMDb 4.1" },
     { title: "Dumb Money", year: 2023, lang: "English", app: "Netflix", added: "2026-12-14", url: "https://www.netflix.com/title/81725549", note: "Directed by Craig Gillespie · IMDb 6.8" },
     { title: "Platoon", year: 1986, lang: "English", app: "Prime Video", added: "2026-12-13", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.2d1eafbf-daab-41d8-8197-f56aa62be253", note: "Directed by Oliver Stone · IMDb 8" },
     { title: "Devil in a Blue Dress", year: 1995, lang: "English", app: "Netflix", added: "2026-12-13", url: "https://www.netflix.com/title/439423", note: "Directed by Carl Franklin · IMDb 6.8" },
     { title: "Mad Max: Fury Road", year: 2015, lang: "English", app: "Netflix", added: "2026-12-13", url: "https://www.netflix.com/title/80025919", note: "Directed by George Miller · IMDb 8.1" },
     { title: "Enemy", year: 2021, lang: "Tamil", app: "SonyLIV", added: "2026-12-13", url: "https://www.sonyliv.com/movies/enemy-1000161148", note: "Directed by Anand Shankar · IMDb 6.1" },
-    { title: "Maarrich", year: 2022, lang: "Hindi", app: "JioHotstar", added: "2026-12-12", url: "https://www.hotstar.com/in/movies/maarrich/1271729601", note: "Directed by Dhruv Lather · IMDb 6.2" },
-    { title: "Runner Runner", year: 2013, lang: "English", app: "Netflix", added: "2026-12-12", url: "https://www.netflix.com/title/70273613", note: "Directed by Brad Furman · IMDb 5.6" },
-    { title: "Underworld: Rise of the Lycans", year: 2009, lang: "English", app: "JioHotstar", added: "2026-12-12", url: "https://www.hotstar.com/in/movies/underworld-rise-of-the-lycans/1271727639", note: "Directed by Patrick Tatopoulos · IMDb 6.5" },
-    { title: "Secret of Kalinga", year: 2026, lang: "Malayalam", app: "JioHotstar", added: "2026-12-12", url: "https://www.hotstar.com/in/movies/secret-of-kalinga/1271730194", note: "IMDb 4.5" },
-    { title: "A Charlie Brown Christmas", year: 1965, lang: "English", app: "Prime Video", added: "2026-12-12", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.7a580716-1c88-4cd4-952c-11905e20672e", note: "Directed by Bill Melendez · IMDb 8.3", kids: true },
-    { title: "The Last Emperor", year: 1987, lang: "English", app: "Prime Video", added: "2026-12-11", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.e9062d8d-fadc-49ef-9ad3-ab2edada3d41", note: "Directed by Bernardo Bertolucci · IMDb 7.7" },
-    { title: "Last Christmas", year: 2019, lang: "English", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/81115192", note: "Directed by Paul Feig · IMDb 6.5" },
-    { title: "John Doe", year: 2026, lang: "Tamil", app: "Netflix", added: "2026-12-10", url: "https://www.netflix.com/title/83156323", note: "Directed by Madhumita · IMDb 8.9" },
   ],
 };
 
