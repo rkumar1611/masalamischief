@@ -1301,22 +1301,22 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-15",
+  checked: "2026-12-16",
   items: [
+    { title: "Spider-Man: Into the Spider-Verse", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.8cb3d0d2-8276-69ba-e66b-f200871aacf7", note: "Directed by Rodney Rothman  · IMDb 8.4", kids: true },
+    { title: "Jumanji: The Next Level", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.f0b764be-4838-4b3e-065a-f346a84c25cf", note: "Directed by Jake Kasdan · IMDb 6.6" },
+    { title: "Spider-Man", year: 2002, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.16a9f6fd-c82a-d83d-6bfc-0265e317f307", note: "Directed by Sam Raimi · IMDb 7.5" },
+    { title: "Spider-Man: Homecoming", year: 2017, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.b8ae7ac5-df1a-918c-02be-56fea135a055", note: "Directed by Jon Watts · IMDb 7.4" },
+    { title: "Jumanji: Welcome to the Jungle", year: 2017, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.80b01be8-9b16-5d55-4118-07db2f948bd3", note: "Directed by Jake Kasdan · IMDb 6.9" },
+    { title: "The Equalizer", year: 2014, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.64a9f694-ac15-f72f-7968-e829a9132ad5", note: "Directed by Antoine Fuqua · IMDb 7.3" },
+    { title: "Spider-Man: Far from Home", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.bab5dba3-e2d0-4ce8-d520-961b4db0be7a", note: "Directed by Jon Watts · IMDb 7.3" },
+    { title: "The Equalizer 2", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.4ab2a1f6-993b-e085-4729-e897d3cc2bbd", note: "Directed by Antoine Fuqua · IMDb 6.7" },
+    { title: "Spider-Man 2", year: 2004, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.10a9f70b-efa3-460e-445d-287ec4ce2ecd", note: "Directed by Sam Raimi · IMDb 7.5" },
+    { title: "Lizzie", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.fb333ba3-cf12-4886-bf37-ba199b291eb2", note: "Directed by Craig William Macneill · IMDb 5.9" },
     { title: "A History of Violence", year: 2005, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/70032597", note: "Directed by David Cronenberg · IMDb 7.4" },
     { title: "The Intern", year: 2015, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/80047616", note: "Directed by Nancy Meyers · IMDb 7.1" },
     { title: "Silenced", year: 2011, lang: "Korean", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/70241118", note: "Directed by Hwang Dong-hyuk · IMDb 8" },
     { title: "Barbarian", year: 2022, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/81622499", note: "Directed by Zach Cregger · IMDb 7" },
-    { title: "Short Circuit 2", year: 1988, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/60020895", note: "Directed by Kenneth Johnson · IMDb 5.8", kids: true },
-    { title: "The 5th Wave", year: 2016, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/80067831", note: "Directed by J Blakeson · IMDb 5.2" },
-    { title: "Hall Pass", year: 2011, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/70140914", note: "Directed by Peter Farrelly  · IMDb 5.9" },
-    { title: "Miraculous World: New York, United HeroeZ", year: 2020, app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/81754915", note: "Directed by Thomas Astruc · IMDb 7.2", kids: true },
-    { title: "Ice Cream Man", year: 2026, lang: "English", app: "Prime Video", added: "2026-12-15", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.35aab73e-2433-42b0-a831-e55170d1fb4d", note: "Directed by Eli Roth · IMDb 4.1" },
-    { title: "Dumb Money", year: 2023, lang: "English", app: "Netflix", added: "2026-12-14", url: "https://www.netflix.com/title/81725549", note: "Directed by Craig Gillespie · IMDb 6.8" },
-    { title: "Platoon", year: 1986, lang: "English", app: "Prime Video", added: "2026-12-13", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.2d1eafbf-daab-41d8-8197-f56aa62be253", note: "Directed by Oliver Stone · IMDb 8" },
-    { title: "Devil in a Blue Dress", year: 1995, lang: "English", app: "Netflix", added: "2026-12-13", url: "https://www.netflix.com/title/439423", note: "Directed by Carl Franklin · IMDb 6.8" },
-    { title: "Mad Max: Fury Road", year: 2015, lang: "English", app: "Netflix", added: "2026-12-13", url: "https://www.netflix.com/title/80025919", note: "Directed by George Miller · IMDb 8.1" },
-    { title: "Enemy", year: 2021, lang: "Tamil", app: "SonyLIV", added: "2026-12-13", url: "https://www.sonyliv.com/movies/enemy-1000161148", note: "Directed by Anand Shankar · IMDb 6.1" },
   ],
 };
 
