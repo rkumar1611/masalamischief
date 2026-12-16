@@ -1303,6 +1303,7 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-16",
   items: [
+    { title: "Ye Maaya Chesave", year: 2010, lang: "Telugu", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/83345016", note: "Directed by Gautham Vasudev Menon · IMDb 7.7" },
     { title: "The Croods: A New Age", year: 2020, lang: "English", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/81199142", note: "Directed by Joel Crawford · IMDb 6.9", kids: true },
     { title: "The Forest", year: 2016, lang: "English", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/80049282", note: "Directed by Jason Zada · IMDb 4.8" },
     { title: "Avvai Shanmugi", year: 1996, lang: "Tamil", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/60025906", note: "Directed by K. S. Ravikumar · IMDb 7.9" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "The Equalizer", year: 2014, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.64a9f694-ac15-f72f-7968-e829a9132ad5", note: "Directed by Antoine Fuqua · IMDb 7.3" },
     { title: "Spider-Man: Far from Home", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.bab5dba3-e2d0-4ce8-d520-961b4db0be7a", note: "Directed by Jon Watts · IMDb 7.3" },
     { title: "The Equalizer 2", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.4ab2a1f6-993b-e085-4729-e897d3cc2bbd", note: "Directed by Antoine Fuqua · IMDb 6.7" },
-    { title: "Spider-Man 2", year: 2004, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.10a9f70b-efa3-460e-445d-287ec4ce2ecd", note: "Directed by Sam Raimi · IMDb 7.5" },
   ],
 };
 
