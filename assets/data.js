@@ -1303,6 +1303,11 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-16",
   items: [
+    { title: "The Croods: A New Age", year: 2020, lang: "English", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/81199142", note: "Directed by Joel Crawford · IMDb 6.9", kids: true },
+    { title: "The Forest", year: 2016, lang: "English", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/80049282", note: "Directed by Jason Zada · IMDb 4.8" },
+    { title: "Avvai Shanmugi", year: 1996, lang: "Tamil", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/60025906", note: "Directed by K. S. Ravikumar · IMDb 7.9" },
+    { title: "The Croods", year: 2013, lang: "English", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/70143241", note: "Directed by Chris Sanders  · IMDb 7.1", kids: true },
+    { title: "Ninnu Kori", year: 2017, lang: "Telugu", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/80200973", note: "Directed by Shiva Nirvana · IMDb 7.5" },
     { title: "Spider-Man: Into the Spider-Verse", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.8cb3d0d2-8276-69ba-e66b-f200871aacf7", note: "Directed by Rodney Rothman  · IMDb 8.4", kids: true },
     { title: "Jumanji: The Next Level", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.f0b764be-4838-4b3e-065a-f346a84c25cf", note: "Directed by Jake Kasdan · IMDb 6.6" },
     { title: "Spider-Man", year: 2002, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.16a9f6fd-c82a-d83d-6bfc-0265e317f307", note: "Directed by Sam Raimi · IMDb 7.5" },
@@ -1312,11 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Spider-Man: Far from Home", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.bab5dba3-e2d0-4ce8-d520-961b4db0be7a", note: "Directed by Jon Watts · IMDb 7.3" },
     { title: "The Equalizer 2", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.4ab2a1f6-993b-e085-4729-e897d3cc2bbd", note: "Directed by Antoine Fuqua · IMDb 6.7" },
     { title: "Spider-Man 2", year: 2004, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.10a9f70b-efa3-460e-445d-287ec4ce2ecd", note: "Directed by Sam Raimi · IMDb 7.5" },
-    { title: "Lizzie", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.fb333ba3-cf12-4886-bf37-ba199b291eb2", note: "Directed by Craig William Macneill · IMDb 5.9" },
-    { title: "A History of Violence", year: 2005, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/70032597", note: "Directed by David Cronenberg · IMDb 7.4" },
-    { title: "The Intern", year: 2015, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/80047616", note: "Directed by Nancy Meyers · IMDb 7.1" },
-    { title: "Silenced", year: 2011, lang: "Korean", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/70241118", note: "Directed by Hwang Dong-hyuk · IMDb 8" },
-    { title: "Barbarian", year: 2022, lang: "English", app: "Netflix", added: "2026-12-15", url: "https://www.netflix.com/title/81622499", note: "Directed by Zach Cregger · IMDb 7" },
   ],
 };
 
