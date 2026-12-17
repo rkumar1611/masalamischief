@@ -1303,6 +1303,10 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-17",
   items: [
+    { title: "The Beguiled", year: 2017, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/80164400", note: "Directed by Sofia Coppola · IMDb 6.3" },
+    { title: "Robotech: The Shadow Chronicles", year: 2006, lang: "English", app: "SonyLIV", added: "2026-12-17", url: "https://www.sonyliv.com/movies/robotech-the-shadow-chronicles-1090528937", note: "Directed by Tommy Yune · IMDb 6.3" },
+    { title: "Arthur Christmas", year: 2011, lang: "English", app: "SonyLIV", added: "2026-12-17", url: "https://www.sonyliv.com/movies/arthur-christmas-1090559662", note: "Directed by Sarah Smith · IMDb 7.1", kids: true },
+    { title: "Sardar", year: 2022, lang: "Tamil", app: "Prime Video", added: "2026-12-17", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.81c1596f-14b8-4cd4-a783-a495e1658ebb", note: "Directed by P. S. Mithran · IMDb 7.4" },
     { title: "ENE Repeat", year: 2026, lang: "Telugu", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/83303747", note: "Directed by Tharun Bhascker · IMDb 7.2" },
     { title: "Father Figures", year: 2017, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/80108180", note: "Directed by Lawrence Sher · IMDb 5.6" },
     { title: "Get Hard", year: 2015, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/80018689", note: "Directed by Etan Cohen · IMDb 6" },
@@ -1313,10 +1317,6 @@ const NEW_ON_OTT = {
     { title: "M.C.A", year: 2017, lang: "Telugu", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/83345212", note: "Directed by Venu Sriram · IMDb 6.1", kids: true },
     { title: "Ye Maaya Chesave", year: 2010, lang: "Telugu", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/83345016", note: "Directed by Gautham Vasudev Menon · IMDb 7.7" },
     { title: "The Croods: A New Age", year: 2020, lang: "English", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/81199142", note: "Directed by Joel Crawford · IMDb 6.9", kids: true },
-    { title: "The Forest", year: 2016, lang: "English", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/80049282", note: "Directed by Jason Zada · IMDb 4.8" },
-    { title: "Avvai Shanmugi", year: 1996, lang: "Tamil", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/60025906", note: "Directed by K. S. Ravikumar · IMDb 7.9" },
-    { title: "The Croods", year: 2013, lang: "English", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/70143241", note: "Directed by Chris Sanders  · IMDb 7.1", kids: true },
-    { title: "Ninnu Kori", year: 2017, lang: "Telugu", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/80200973", note: "Directed by Shiva Nirvana · IMDb 7.5" },
   ],
 };
 
