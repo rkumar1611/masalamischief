@@ -1301,22 +1301,22 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-16",
+  checked: "2026-12-17",
   items: [
+    { title: "ENE Repeat", year: 2026, lang: "Telugu", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/83303747", note: "Directed by Tharun Bhascker · IMDb 7.2" },
+    { title: "Father Figures", year: 2017, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/80108180", note: "Directed by Lawrence Sher · IMDb 5.6" },
+    { title: "Get Hard", year: 2015, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/80018689", note: "Directed by Etan Cohen · IMDb 6" },
+    { title: "Multiplicity", year: 1996, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/780654", note: "Directed by Harold Ramis · IMDb 6.2" },
+    { title: "Sucker Punch", year: 2011, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/70135898", note: "Directed by Zack Snyder · IMDb 6.1" },
+    { title: "My Girl 2", year: 1994, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/60025091", note: "Directed by Howard Zieff · IMDb 5.3", kids: true },
+    { title: "House of Sand and Fog", year: 2003, lang: "English", app: "Prime Video", added: "2026-12-17", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.189047e1-4e9c-426a-9ee7-31c88727348c", note: "Directed by Vadim Perelman · IMDb 7.5" },
+    { title: "M.C.A", year: 2017, lang: "Telugu", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/83345212", note: "Directed by Venu Sriram · IMDb 6.1", kids: true },
     { title: "Ye Maaya Chesave", year: 2010, lang: "Telugu", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/83345016", note: "Directed by Gautham Vasudev Menon · IMDb 7.7" },
     { title: "The Croods: A New Age", year: 2020, lang: "English", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/81199142", note: "Directed by Joel Crawford · IMDb 6.9", kids: true },
     { title: "The Forest", year: 2016, lang: "English", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/80049282", note: "Directed by Jason Zada · IMDb 4.8" },
     { title: "Avvai Shanmugi", year: 1996, lang: "Tamil", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/60025906", note: "Directed by K. S. Ravikumar · IMDb 7.9" },
     { title: "The Croods", year: 2013, lang: "English", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/70143241", note: "Directed by Chris Sanders  · IMDb 7.1", kids: true },
     { title: "Ninnu Kori", year: 2017, lang: "Telugu", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/80200973", note: "Directed by Shiva Nirvana · IMDb 7.5" },
-    { title: "Spider-Man: Into the Spider-Verse", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.8cb3d0d2-8276-69ba-e66b-f200871aacf7", note: "Directed by Rodney Rothman  · IMDb 8.4", kids: true },
-    { title: "Jumanji: The Next Level", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.f0b764be-4838-4b3e-065a-f346a84c25cf", note: "Directed by Jake Kasdan · IMDb 6.6" },
-    { title: "Spider-Man", year: 2002, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.16a9f6fd-c82a-d83d-6bfc-0265e317f307", note: "Directed by Sam Raimi · IMDb 7.5" },
-    { title: "Spider-Man: Homecoming", year: 2017, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.b8ae7ac5-df1a-918c-02be-56fea135a055", note: "Directed by Jon Watts · IMDb 7.4" },
-    { title: "Jumanji: Welcome to the Jungle", year: 2017, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.80b01be8-9b16-5d55-4118-07db2f948bd3", note: "Directed by Jake Kasdan · IMDb 6.9" },
-    { title: "The Equalizer", year: 2014, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.64a9f694-ac15-f72f-7968-e829a9132ad5", note: "Directed by Antoine Fuqua · IMDb 7.3" },
-    { title: "Spider-Man: Far from Home", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.bab5dba3-e2d0-4ce8-d520-961b4db0be7a", note: "Directed by Jon Watts · IMDb 7.3" },
-    { title: "The Equalizer 2", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-16", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.4ab2a1f6-993b-e085-4729-e897d3cc2bbd", note: "Directed by Antoine Fuqua · IMDb 6.7" },
   ],
 };
 
