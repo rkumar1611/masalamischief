@@ -1303,6 +1303,7 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-18",
   items: [
+    { title: "Chaaver", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-18", url: "https://www.sonyliv.com/movies/chaaver-1000253148", note: "Directed by Tinu Pappachan · IMDb 6.2" },
     { title: "Udta Teer", year: 2026, lang: "Hindi", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81902060", note: "Directed by Aakash Kaushik · IMDb 6.7" },
     { title: "The Night Before", year: 2015, lang: "English", app: "SonyLIV", added: "2026-12-18", url: "https://www.sonyliv.com/movies/the-night-before-1090559862", note: "Directed by Jonathan Levine · IMDb 6.4" },
     { title: "Chaaver", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-18", url: "https://www.sonyliv.com/movies/chaaver-1000253150", note: "Directed by Tinu Pappachan · IMDb 6.2" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Nanny McPhee", year: 2005, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70040681", note: "Directed by Kirk Jones · IMDb 6.6", kids: true },
     { title: "The Beguiled", year: 2017, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/80164400", note: "Directed by Sofia Coppola · IMDb 6.3" },
     { title: "Robotech: The Shadow Chronicles", year: 2006, lang: "English", app: "SonyLIV", added: "2026-12-17", url: "https://www.sonyliv.com/movies/robotech-the-shadow-chronicles-1090528937", note: "Directed by Tommy Yune · IMDb 6.3" },
-    { title: "Arthur Christmas", year: 2011, lang: "English", app: "SonyLIV", added: "2026-12-17", url: "https://www.sonyliv.com/movies/arthur-christmas-1090559662", note: "Directed by Sarah Smith · IMDb 7.1", kids: true },
   ],
 };
 
