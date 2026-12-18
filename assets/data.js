@@ -1303,6 +1303,9 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-18",
   items: [
+    { title: "Udta Teer", year: 2026, lang: "Hindi", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81902060", note: "Directed by Aakash Kaushik · IMDb 6.7" },
+    { title: "The Night Before", year: 2015, lang: "English", app: "SonyLIV", added: "2026-12-18", url: "https://www.sonyliv.com/movies/the-night-before-1090559862", note: "Directed by Jonathan Levine · IMDb 6.4" },
+    { title: "Chaaver", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-18", url: "https://www.sonyliv.com/movies/chaaver-1000253150", note: "Directed by Tinu Pappachan · IMDb 6.2" },
     { title: "O.M: Operation Mole", year: 2026, lang: "Tamil", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/82134625", note: "Directed by Rajkumar Periasamy · IMDb 8.5" },
     { title: "Kung Fu Panda", year: 2008, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70075480", note: "Directed by Mark Osborne  · IMDb 7.6", kids: true },
     { title: "Tenet", year: 2020, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81198930", note: "Directed by Christopher Nolan · IMDb 7.3" },
@@ -1314,9 +1317,6 @@ const NEW_ON_OTT = {
     { title: "The Beguiled", year: 2017, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/80164400", note: "Directed by Sofia Coppola · IMDb 6.3" },
     { title: "Robotech: The Shadow Chronicles", year: 2006, lang: "English", app: "SonyLIV", added: "2026-12-17", url: "https://www.sonyliv.com/movies/robotech-the-shadow-chronicles-1090528937", note: "Directed by Tommy Yune · IMDb 6.3" },
     { title: "Arthur Christmas", year: 2011, lang: "English", app: "SonyLIV", added: "2026-12-17", url: "https://www.sonyliv.com/movies/arthur-christmas-1090559662", note: "Directed by Sarah Smith · IMDb 7.1", kids: true },
-    { title: "Sardar", year: 2022, lang: "Tamil", app: "Prime Video", added: "2026-12-17", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.81c1596f-14b8-4cd4-a783-a495e1658ebb", note: "Directed by P. S. Mithran · IMDb 7.4" },
-    { title: "ENE Repeat", year: 2026, lang: "Telugu", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/83303747", note: "Directed by Tharun Bhascker · IMDb 7.2" },
-    { title: "Father Figures", year: 2017, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/80108180", note: "Directed by Lawrence Sher · IMDb 5.6" },
   ],
 };
 
