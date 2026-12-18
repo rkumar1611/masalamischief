@@ -1301,22 +1301,22 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-17",
+  checked: "2026-12-18",
   items: [
+    { title: "O.M: Operation Mole", year: 2026, lang: "Tamil", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/82134625", note: "Directed by Rajkumar Periasamy · IMDb 8.5" },
+    { title: "Kung Fu Panda", year: 2008, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70075480", note: "Directed by Mark Osborne  · IMDb 7.6", kids: true },
+    { title: "Tenet", year: 2020, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81198930", note: "Directed by Christopher Nolan · IMDb 7.3" },
+    { title: "Crawl", year: 2019, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/80203186", note: "Directed by Alexandre Aja · IMDb 6.1" },
+    { title: "Bumblebee", year: 2018, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81004276", note: "Directed by Travis Knight · IMDb 6.7" },
+    { title: "Quarantine 2: Terminal", year: 2011, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70189294", note: "Directed by John Pogue · IMDb 5.2" },
+    { title: "Kung Fu Panda 2", year: 2011, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70126574", note: "Directed by Jennifer Yuh Nelson · IMDb 7.3", kids: true },
+    { title: "Nanny McPhee", year: 2005, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70040681", note: "Directed by Kirk Jones · IMDb 6.6", kids: true },
     { title: "The Beguiled", year: 2017, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/80164400", note: "Directed by Sofia Coppola · IMDb 6.3" },
     { title: "Robotech: The Shadow Chronicles", year: 2006, lang: "English", app: "SonyLIV", added: "2026-12-17", url: "https://www.sonyliv.com/movies/robotech-the-shadow-chronicles-1090528937", note: "Directed by Tommy Yune · IMDb 6.3" },
     { title: "Arthur Christmas", year: 2011, lang: "English", app: "SonyLIV", added: "2026-12-17", url: "https://www.sonyliv.com/movies/arthur-christmas-1090559662", note: "Directed by Sarah Smith · IMDb 7.1", kids: true },
     { title: "Sardar", year: 2022, lang: "Tamil", app: "Prime Video", added: "2026-12-17", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.81c1596f-14b8-4cd4-a783-a495e1658ebb", note: "Directed by P. S. Mithran · IMDb 7.4" },
     { title: "ENE Repeat", year: 2026, lang: "Telugu", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/83303747", note: "Directed by Tharun Bhascker · IMDb 7.2" },
     { title: "Father Figures", year: 2017, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/80108180", note: "Directed by Lawrence Sher · IMDb 5.6" },
-    { title: "Get Hard", year: 2015, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/80018689", note: "Directed by Etan Cohen · IMDb 6" },
-    { title: "Multiplicity", year: 1996, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/780654", note: "Directed by Harold Ramis · IMDb 6.2" },
-    { title: "Sucker Punch", year: 2011, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/70135898", note: "Directed by Zack Snyder · IMDb 6.1" },
-    { title: "My Girl 2", year: 1994, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/60025091", note: "Directed by Howard Zieff · IMDb 5.3", kids: true },
-    { title: "House of Sand and Fog", year: 2003, lang: "English", app: "Prime Video", added: "2026-12-17", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.189047e1-4e9c-426a-9ee7-31c88727348c", note: "Directed by Vadim Perelman · IMDb 7.5" },
-    { title: "M.C.A", year: 2017, lang: "Telugu", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/83345212", note: "Directed by Venu Sriram · IMDb 6.1", kids: true },
-    { title: "Ye Maaya Chesave", year: 2010, lang: "Telugu", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/83345016", note: "Directed by Gautham Vasudev Menon · IMDb 7.7" },
-    { title: "The Croods: A New Age", year: 2020, lang: "English", app: "Netflix", added: "2026-12-16", url: "https://www.netflix.com/title/81199142", note: "Directed by Joel Crawford · IMDb 6.9", kids: true },
   ],
 };
 
