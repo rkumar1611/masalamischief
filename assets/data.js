@@ -1301,8 +1301,14 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-18",
+  checked: "2026-12-19",
   items: [
+    { title: "Queen of the Desert", year: 2015, lang: "English", app: "Prime Video", added: "2026-12-19", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.bdc4dbab-ceb4-4a52-9c75-a4fc8821e71f", note: "Directed by Werner Herzog · IMDb 5.7" },
+    { title: "The Personal History of David Copperfield", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-19", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.566c5be2-e2d3-4a57-96f0-737a8bfe03e5", note: "Directed by Armando Iannucci · IMDb 6.4" },
+    { title: "Submergence", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-19", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.5c9a3d9c-b062-40b5-b470-a08fed7b84de", note: "Directed by Wim Wenders · IMDb 5.4" },
+    { title: "Ray Gunn", year: 2026, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81756797", note: "Directed by Brad Bird · IMDb 7.6", kids: true },
+    { title: "Go", year: 1999, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/18958014", note: "Directed by Doug Liman · IMDb 7.2" },
+    { title: "Nanny McPhee and the Big Bang", year: 2010, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70126488", note: "Directed by Susanna White · IMDb 6.1", kids: true },
     { title: "Chaaver", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-18", url: "https://www.sonyliv.com/movies/chaaver-1000253148", note: "Directed by Tinu Pappachan · IMDb 6.2" },
     { title: "Udta Teer", year: 2026, lang: "Hindi", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81902060", note: "Directed by Aakash Kaushik · IMDb 6.7" },
     { title: "The Night Before", year: 2015, lang: "English", app: "SonyLIV", added: "2026-12-18", url: "https://www.sonyliv.com/movies/the-night-before-1090559862", note: "Directed by Jonathan Levine · IMDb 6.4" },
@@ -1311,12 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Kung Fu Panda", year: 2008, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70075480", note: "Directed by Mark Osborne  · IMDb 7.6", kids: true },
     { title: "Tenet", year: 2020, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81198930", note: "Directed by Christopher Nolan · IMDb 7.3" },
     { title: "Crawl", year: 2019, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/80203186", note: "Directed by Alexandre Aja · IMDb 6.1" },
-    { title: "Bumblebee", year: 2018, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81004276", note: "Directed by Travis Knight · IMDb 6.7" },
-    { title: "Quarantine 2: Terminal", year: 2011, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70189294", note: "Directed by John Pogue · IMDb 5.2" },
-    { title: "Kung Fu Panda 2", year: 2011, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70126574", note: "Directed by Jennifer Yuh Nelson · IMDb 7.3", kids: true },
-    { title: "Nanny McPhee", year: 2005, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70040681", note: "Directed by Kirk Jones · IMDb 6.6", kids: true },
-    { title: "The Beguiled", year: 2017, lang: "English", app: "Netflix", added: "2026-12-17", url: "https://www.netflix.com/title/80164400", note: "Directed by Sofia Coppola · IMDb 6.3" },
-    { title: "Robotech: The Shadow Chronicles", year: 2006, lang: "English", app: "SonyLIV", added: "2026-12-17", url: "https://www.sonyliv.com/movies/robotech-the-shadow-chronicles-1090528937", note: "Directed by Tommy Yune · IMDb 6.3" },
   ],
 };
 
