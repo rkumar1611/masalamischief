@@ -20,9 +20,9 @@
 <url><loc>https://masalamischief.in/ott?app=lionsgate-play</loc></url>
 <url><loc>https://masalamischief.in/ott?app=crunchyroll</loc></url>
 <url><loc>https://masalamischief.in/ott?app=apple-tv</loc></url>
+<url><loc>https://masalamischief.in/ott?l=hi</loc></url>
 <url><loc>https://masalamischief.in/ott?l=en</loc></url>
 <url><loc>https://masalamischief.in/ott?l=ko</loc></url>
-<url><loc>https://masalamischief.in/ott?l=hi</loc></url>
 <url><loc>https://masalamischief.in/ott?l=te</loc></url>
 <url><loc>https://masalamischief.in/ott?l=ja</loc></url>
 <url><loc>https://masalamischief.in/ott?l=ta</loc></url>
@@ -783,6 +783,7 @@
 <url><loc>https://masalamischief.in/best?l=ja&amp;g=music</loc></url>
 <url><loc>https://masalamischief.in/best?l=ja&amp;g=war</loc></url>
 <url><loc>https://masalamischief.in/best?l=ja&amp;g=history</loc></url>
+<url><loc>https://masalamischief.in/best?l=ja&amp;y=2026</loc></url>
 <url><loc>https://masalamischief.in/best?l=ja&amp;y=2025</loc></url>
 <url><loc>https://masalamischief.in/best?l=ja&amp;y=2024</loc></url>
 <url><loc>https://masalamischief.in/best?l=ja&amp;y=2023</loc></url>
@@ -855,8 +856,8 @@
 <url><loc>https://masalamischief.in/best?l=ja&amp;app=prime-video&amp;g=action-adventure&amp;k=tv</loc></url>
 <url><loc>https://masalamischief.in/best?l=ja&amp;app=prime-video&amp;g=sci-fi-fantasy&amp;k=tv</loc></url>
 <url><loc>https://masalamischief.in/upcoming</loc></url>
-<url><loc>https://masalamischief.in/upcoming?l=bn</loc></url>
 <url><loc>https://masalamischief.in/upcoming?l=kn</loc></url>
+<url><loc>https://masalamischief.in/upcoming?l=bn</loc></url>
 <url><loc>https://masalamischief.in/upcoming?l=ko</loc></url>
 <url><loc>https://masalamischief.in/upcoming?l=en</loc></url>
 <url><loc>https://masalamischief.in/upcoming?l=hi</loc></url>
