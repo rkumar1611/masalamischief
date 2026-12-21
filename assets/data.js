@@ -1301,8 +1301,12 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-19",
+  checked: "2026-12-21",
   items: [
+    { title: "This Christmas", year: 2007, lang: "English", app: "SonyLIV", added: "2026-12-21", url: "https://www.sonyliv.com/movies/this-christmas-1090560037", note: "Directed by Preston A. Whitmore II · IMDb 6.4" },
+    { title: "Varshangalkku Shesham", year: 2024, lang: "Malayalam", app: "SonyLIV", added: "2026-12-21", url: "https://www.sonyliv.com/movies/varshangalkku-shesham-1000278569", note: "Directed by Vineeth Sreenivasan · IMDb 6.6" },
+    { title: "One Night Only", year: 2026, lang: "English", app: "JioHotstar", added: "2026-12-21", url: "https://www.hotstar.com/in/movies/one-night-only/1271726841", note: "Directed by Will Gluck · IMDb 6" },
+    { title: "Namastey London", year: 2007, lang: "Hindi", app: "JioHotstar", added: "2026-12-21", url: "https://www.hotstar.com/in/movies/namastey-london/1271733042", note: "Directed by Vipul Amrutlal Shah · IMDb 7.1" },
     { title: "Charlie and the Chocolate Factory", year: 2005, lang: "English", app: "Netflix", added: "2026-12-19", url: "https://www.netflix.com/title/70021648", note: "Directed by Tim Burton · IMDb 6.7", kids: true },
     { title: "The Dark Heaven", year: 2026, lang: "Tamil", app: "JioHotstar", added: "2026-12-19", url: "https://www.hotstar.com/in/movies/the-dark-heaven/1271733299", note: "Directed by Balaaji · IMDb 5.6" },
     { title: "Queen of the Desert", year: 2015, lang: "English", app: "Prime Video", added: "2026-12-19", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.bdc4dbab-ceb4-4a52-9c75-a4fc8821e71f", note: "Directed by Werner Herzog · IMDb 5.7" },
@@ -1313,10 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Nanny McPhee and the Big Bang", year: 2010, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70126488", note: "Directed by Susanna White · IMDb 6.1", kids: true },
     { title: "Chaaver", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-18", url: "https://www.sonyliv.com/movies/chaaver-1000253148", note: "Directed by Tinu Pappachan · IMDb 6.2" },
     { title: "Udta Teer", year: 2026, lang: "Hindi", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81902060", note: "Directed by Aakash Kaushik · IMDb 6.7" },
-    { title: "The Night Before", year: 2015, lang: "English", app: "SonyLIV", added: "2026-12-18", url: "https://www.sonyliv.com/movies/the-night-before-1090559862", note: "Directed by Jonathan Levine · IMDb 6.4" },
-    { title: "Chaaver", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-18", url: "https://www.sonyliv.com/movies/chaaver-1000253150", note: "Directed by Tinu Pappachan · IMDb 6.2" },
-    { title: "O.M: Operation Mole", year: 2026, lang: "Tamil", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/82134625", note: "Directed by Rajkumar Periasamy · IMDb 8.5" },
-    { title: "Kung Fu Panda", year: 2008, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70075480", note: "Directed by Mark Osborne  · IMDb 7.6", kids: true },
   ],
 };
 
