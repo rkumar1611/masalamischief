@@ -1303,6 +1303,10 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-21",
   items: [
+    { title: "Nobody 2", year: 2025, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81948261", note: "Directed by Timo Tjahjanto · IMDb 6.3" },
+    { title: "A Big Bold Beautiful Journey", year: 2025, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81915929", note: "Directed by Kogonada · IMDb 6" },
+    { title: "Ladder 49", year: 2004, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/70002006", note: "Directed by Jay Russell · IMDb 6.5" },
+    { title: "WHAT DID JACK DO?", year: 2017, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81226955", note: "Directed by David Lynch · IMDb 6.4" },
     { title: "This Christmas", year: 2007, lang: "English", app: "SonyLIV", added: "2026-12-21", url: "https://www.sonyliv.com/movies/this-christmas-1090560037", note: "Directed by Preston A. Whitmore II · IMDb 6.4" },
     { title: "Varshangalkku Shesham", year: 2024, lang: "Malayalam", app: "SonyLIV", added: "2026-12-21", url: "https://www.sonyliv.com/movies/varshangalkku-shesham-1000278569", note: "Directed by Vineeth Sreenivasan · IMDb 6.6" },
     { title: "One Night Only", year: 2026, lang: "English", app: "JioHotstar", added: "2026-12-21", url: "https://www.hotstar.com/in/movies/one-night-only/1271726841", note: "Directed by Will Gluck · IMDb 6" },
@@ -1313,10 +1317,6 @@ const NEW_ON_OTT = {
     { title: "The Personal History of David Copperfield", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-19", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.566c5be2-e2d3-4a57-96f0-737a8bfe03e5", note: "Directed by Armando Iannucci · IMDb 6.4" },
     { title: "Submergence", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-19", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.5c9a3d9c-b062-40b5-b470-a08fed7b84de", note: "Directed by Wim Wenders · IMDb 5.4" },
     { title: "Ray Gunn", year: 2026, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81756797", note: "Directed by Brad Bird · IMDb 7.6", kids: true },
-    { title: "Go", year: 1999, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/18958014", note: "Directed by Doug Liman · IMDb 7.2" },
-    { title: "Nanny McPhee and the Big Bang", year: 2010, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/70126488", note: "Directed by Susanna White · IMDb 6.1", kids: true },
-    { title: "Chaaver", year: 2023, lang: "Malayalam", app: "SonyLIV", added: "2026-12-18", url: "https://www.sonyliv.com/movies/chaaver-1000253148", note: "Directed by Tinu Pappachan · IMDb 6.2" },
-    { title: "Udta Teer", year: 2026, lang: "Hindi", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81902060", note: "Directed by Aakash Kaushik · IMDb 6.7" },
   ],
 };
 
