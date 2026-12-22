@@ -1301,8 +1301,9 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-21",
+  checked: "2026-12-22",
   items: [
+    { title: "Operation Java", year: 2021, lang: "Malayalam", app: "JioHotstar", added: "2026-12-22", url: "https://www.hotstar.com/in/movies/operation-java/1271733046", note: "Directed by Tharun Moorthy · IMDb 8" },
     { title: "Nobody 2", year: 2025, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81948261", note: "Directed by Timo Tjahjanto · IMDb 6.3" },
     { title: "A Big Bold Beautiful Journey", year: 2025, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81915929", note: "Directed by Kogonada · IMDb 6" },
     { title: "Ladder 49", year: 2004, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/70002006", note: "Directed by Jay Russell · IMDb 6.5" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Queen of the Desert", year: 2015, lang: "English", app: "Prime Video", added: "2026-12-19", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.bdc4dbab-ceb4-4a52-9c75-a4fc8821e71f", note: "Directed by Werner Herzog · IMDb 5.7" },
     { title: "The Personal History of David Copperfield", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-19", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.566c5be2-e2d3-4a57-96f0-737a8bfe03e5", note: "Directed by Armando Iannucci · IMDb 6.4" },
     { title: "Submergence", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-19", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.5c9a3d9c-b062-40b5-b470-a08fed7b84de", note: "Directed by Wim Wenders · IMDb 5.4" },
-    { title: "Ray Gunn", year: 2026, lang: "English", app: "Netflix", added: "2026-12-18", url: "https://www.netflix.com/title/81756797", note: "Directed by Brad Bird · IMDb 7.6", kids: true },
   ],
 };
 
