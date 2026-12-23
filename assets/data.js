@@ -1303,7 +1303,9 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-23",
   items: [
+    { title: "Kung Fu Hustle", year: 2004, app: "JioHotstar", added: "2026-12-23", url: "https://www.hotstar.com/in/movies/kung-fu-hustle/1271727855", note: "Directed by Stephen Chow · IMDb 7.7" },
     { title: "Citizen Vigilante", year: 2026, lang: "English", app: "JioHotstar", added: "2026-12-23", url: "https://www.hotstar.com/in/movies/citizen-vigilante/1271733048", note: "Directed by Uwe Boll · IMDb 5.7" },
+    { title: "Touch Chesi Chudu", year: 2018, lang: "Telugu", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/83345051", note: "Directed by Vikram Sirikonda · IMDb 4.8" },
     { title: "Yes Man", year: 2008, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/70100379", note: "Directed by Peyton Reed · IMDb 6.8" },
     { title: "Snow White and the Huntsman", year: 2012, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/70217912", note: "Directed by Rupert Sanders · IMDb 6.1" },
     { title: "Raja the Great", year: 2017, lang: "Telugu", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/83345055", note: "Directed by Anil Ravipudi · IMDb 6.3" },
@@ -1315,8 +1317,6 @@ const NEW_ON_OTT = {
     { title: "A Big Bold Beautiful Journey", year: 2025, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81915929", note: "Directed by Kogonada · IMDb 6" },
     { title: "Ladder 49", year: 2004, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/70002006", note: "Directed by Jay Russell · IMDb 6.5" },
     { title: "WHAT DID JACK DO?", year: 2017, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81226955", note: "Directed by David Lynch · IMDb 6.4" },
-    { title: "This Christmas", year: 2007, lang: "English", app: "SonyLIV", added: "2026-12-21", url: "https://www.sonyliv.com/movies/this-christmas-1090560037", note: "Directed by Preston A. Whitmore II · IMDb 6.4" },
-    { title: "Varshangalkku Shesham", year: 2024, lang: "Malayalam", app: "SonyLIV", added: "2026-12-21", url: "https://www.sonyliv.com/movies/varshangalkku-shesham-1000278569", note: "Directed by Vineeth Sreenivasan · IMDb 6.6" },
   ],
 };
 
