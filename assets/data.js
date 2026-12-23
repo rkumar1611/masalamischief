@@ -1301,8 +1301,15 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-22",
+  checked: "2026-12-23",
   items: [
+    { title: "Citizen Vigilante", year: 2026, lang: "English", app: "JioHotstar", added: "2026-12-23", url: "https://www.hotstar.com/in/movies/citizen-vigilante/1271733048", note: "Directed by Uwe Boll · IMDb 5.7" },
+    { title: "Yes Man", year: 2008, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/70100379", note: "Directed by Peyton Reed · IMDb 6.8" },
+    { title: "Snow White and the Huntsman", year: 2012, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/70217912", note: "Directed by Rupert Sanders · IMDb 6.1" },
+    { title: "Raja the Great", year: 2017, lang: "Telugu", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/83345055", note: "Directed by Anil Ravipudi · IMDb 6.3" },
+    { title: "The Huntsman: Winter's War", year: 2016, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/80085316", note: "Directed by Cedric Nicolas-Troyan · IMDb 6.1" },
+    { title: "The Replacement Killers", year: 1998, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/60022480", note: "Directed by Antoine Fuqua · IMDb 6.1" },
+    { title: "Richard Jewell", year: 2019, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/81211846", note: "Directed by Clint Eastwood · IMDb 7.5" },
     { title: "Operation Java", year: 2021, lang: "Malayalam", app: "JioHotstar", added: "2026-12-22", url: "https://www.hotstar.com/in/movies/operation-java/1271733046", note: "Directed by Tharun Moorthy · IMDb 8" },
     { title: "Nobody 2", year: 2025, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81948261", note: "Directed by Timo Tjahjanto · IMDb 6.3" },
     { title: "A Big Bold Beautiful Journey", year: 2025, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81915929", note: "Directed by Kogonada · IMDb 6" },
@@ -1310,13 +1317,6 @@ const NEW_ON_OTT = {
     { title: "WHAT DID JACK DO?", year: 2017, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81226955", note: "Directed by David Lynch · IMDb 6.4" },
     { title: "This Christmas", year: 2007, lang: "English", app: "SonyLIV", added: "2026-12-21", url: "https://www.sonyliv.com/movies/this-christmas-1090560037", note: "Directed by Preston A. Whitmore II · IMDb 6.4" },
     { title: "Varshangalkku Shesham", year: 2024, lang: "Malayalam", app: "SonyLIV", added: "2026-12-21", url: "https://www.sonyliv.com/movies/varshangalkku-shesham-1000278569", note: "Directed by Vineeth Sreenivasan · IMDb 6.6" },
-    { title: "One Night Only", year: 2026, lang: "English", app: "JioHotstar", added: "2026-12-21", url: "https://www.hotstar.com/in/movies/one-night-only/1271726841", note: "Directed by Will Gluck · IMDb 6" },
-    { title: "Namastey London", year: 2007, lang: "Hindi", app: "JioHotstar", added: "2026-12-21", url: "https://www.hotstar.com/in/movies/namastey-london/1271733042", note: "Directed by Vipul Amrutlal Shah · IMDb 7.1" },
-    { title: "Charlie and the Chocolate Factory", year: 2005, lang: "English", app: "Netflix", added: "2026-12-19", url: "https://www.netflix.com/title/70021648", note: "Directed by Tim Burton · IMDb 6.7", kids: true },
-    { title: "The Dark Heaven", year: 2026, lang: "Tamil", app: "JioHotstar", added: "2026-12-19", url: "https://www.hotstar.com/in/movies/the-dark-heaven/1271733299", note: "Directed by Balaaji · IMDb 5.6" },
-    { title: "Queen of the Desert", year: 2015, lang: "English", app: "Prime Video", added: "2026-12-19", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.bdc4dbab-ceb4-4a52-9c75-a4fc8821e71f", note: "Directed by Werner Herzog · IMDb 5.7" },
-    { title: "The Personal History of David Copperfield", year: 2019, lang: "English", app: "Prime Video", added: "2026-12-19", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.566c5be2-e2d3-4a57-96f0-737a8bfe03e5", note: "Directed by Armando Iannucci · IMDb 6.4" },
-    { title: "Submergence", year: 2018, lang: "English", app: "Prime Video", added: "2026-12-19", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.5c9a3d9c-b062-40b5-b470-a08fed7b84de", note: "Directed by Wim Wenders · IMDb 5.4" },
   ],
 };
 
