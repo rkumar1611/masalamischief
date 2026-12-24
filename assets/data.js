@@ -1301,8 +1301,13 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-23",
+  checked: "2026-12-24",
   items: [
+    { title: "Top Gun: Maverick", year: 2022, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/81198910", note: "Directed by Joseph Kosinski · IMDb 8.2" },
+    { title: "Top Gun", year: 1986, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/1056189", note: "Directed by Tony Scott · IMDb 7" },
+    { title: "Just Mercy", year: 2019, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/80207506", note: "Directed by Destin Daniel Cretton · IMDb 7.6" },
+    { title: "No Reservations", year: 2007, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/70058017", note: "Directed by Scott Hicks · IMDb 6.4" },
+    { title: "Hail Mary", year: 2026, lang: "Malayalam", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/83192182", note: "IMDb 7.6" },
     { title: "Bujjigaadu", year: 2008, lang: "Telugu", app: "Netflix", added: "2026-12-23", url: "https://www.netflix.com/title/81643778", note: "Directed by Puri Jagannadh · IMDb 6.3" },
     { title: "Kung Fu Hustle", year: 2004, app: "JioHotstar", added: "2026-12-23", url: "https://www.hotstar.com/in/movies/kung-fu-hustle/1271727855", note: "Directed by Stephen Chow · IMDb 7.7" },
     { title: "Citizen Vigilante", year: 2026, lang: "English", app: "JioHotstar", added: "2026-12-23", url: "https://www.hotstar.com/in/movies/citizen-vigilante/1271733048", note: "Directed by Uwe Boll · IMDb 5.7" },
@@ -1312,11 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Raja the Great", year: 2017, lang: "Telugu", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/83345055", note: "Directed by Anil Ravipudi · IMDb 6.3" },
     { title: "The Huntsman: Winter's War", year: 2016, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/80085316", note: "Directed by Cedric Nicolas-Troyan · IMDb 6.1" },
     { title: "The Replacement Killers", year: 1998, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/60022480", note: "Directed by Antoine Fuqua · IMDb 6.1" },
-    { title: "Richard Jewell", year: 2019, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/81211846", note: "Directed by Clint Eastwood · IMDb 7.5" },
-    { title: "Operation Java", year: 2021, lang: "Malayalam", app: "JioHotstar", added: "2026-12-22", url: "https://www.hotstar.com/in/movies/operation-java/1271733046", note: "Directed by Tharun Moorthy · IMDb 8" },
-    { title: "Nobody 2", year: 2025, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81948261", note: "Directed by Timo Tjahjanto · IMDb 6.3" },
-    { title: "A Big Bold Beautiful Journey", year: 2025, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81915929", note: "Directed by Kogonada · IMDb 6" },
-    { title: "Ladder 49", year: 2004, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/70002006", note: "Directed by Jay Russell · IMDb 6.5" },
   ],
 };
 
