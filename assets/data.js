@@ -1303,6 +1303,8 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-24",
   items: [
+    { title: "Serendipity", year: 2001, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/60021634", note: "Directed by Peter Chelsom · IMDb 6.9" },
+    { title: "King Arthur: Legend of the Sword", year: 2017, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/80144140", note: "Directed by Guy Ritchie · IMDb 6.7" },
     { title: "Top Gun: Maverick", year: 2022, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/81198910", note: "Directed by Joseph Kosinski · IMDb 8.2" },
     { title: "Top Gun", year: 1986, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/1056189", note: "Directed by Tony Scott · IMDb 7" },
     { title: "Just Mercy", year: 2019, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/80207506", note: "Directed by Destin Daniel Cretton · IMDb 7.6" },
@@ -1315,8 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Yes Man", year: 2008, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/70100379", note: "Directed by Peyton Reed · IMDb 6.8" },
     { title: "Snow White and the Huntsman", year: 2012, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/70217912", note: "Directed by Rupert Sanders · IMDb 6.1" },
     { title: "Raja the Great", year: 2017, lang: "Telugu", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/83345055", note: "Directed by Anil Ravipudi · IMDb 6.3" },
-    { title: "The Huntsman: Winter's War", year: 2016, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/80085316", note: "Directed by Cedric Nicolas-Troyan · IMDb 6.1" },
-    { title: "The Replacement Killers", year: 1998, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/60022480", note: "Directed by Antoine Fuqua · IMDb 6.1" },
   ],
 };
 
