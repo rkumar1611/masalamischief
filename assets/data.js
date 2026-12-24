@@ -1303,6 +1303,7 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-23",
   items: [
+    { title: "Bujjigaadu", year: 2008, lang: "Telugu", app: "Netflix", added: "2026-12-23", url: "https://www.netflix.com/title/81643778", note: "Directed by Puri Jagannadh · IMDb 6.3" },
     { title: "Kung Fu Hustle", year: 2004, app: "JioHotstar", added: "2026-12-23", url: "https://www.hotstar.com/in/movies/kung-fu-hustle/1271727855", note: "Directed by Stephen Chow · IMDb 7.7" },
     { title: "Citizen Vigilante", year: 2026, lang: "English", app: "JioHotstar", added: "2026-12-23", url: "https://www.hotstar.com/in/movies/citizen-vigilante/1271733048", note: "Directed by Uwe Boll · IMDb 5.7" },
     { title: "Touch Chesi Chudu", year: 2018, lang: "Telugu", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/83345051", note: "Directed by Vikram Sirikonda · IMDb 4.8" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Nobody 2", year: 2025, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81948261", note: "Directed by Timo Tjahjanto · IMDb 6.3" },
     { title: "A Big Bold Beautiful Journey", year: 2025, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81915929", note: "Directed by Kogonada · IMDb 6" },
     { title: "Ladder 49", year: 2004, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/70002006", note: "Directed by Jay Russell · IMDb 6.5" },
-    { title: "WHAT DID JACK DO?", year: 2017, lang: "English", app: "Netflix", added: "2026-12-21", url: "https://www.netflix.com/title/81226955", note: "Directed by David Lynch · IMDb 6.4" },
   ],
 };
 
