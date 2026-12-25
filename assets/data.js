@@ -1303,6 +1303,9 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-25",
   items: [
+    { title: "Aakasamlo Oka Tara", year: 2026, lang: "Telugu", app: "Netflix", added: "2026-12-25", url: "https://www.netflix.com/title/81994052", note: "Directed by Pavan Sadineni · IMDb 8.6" },
+    { title: "1941", year: 1979, lang: "English", app: "Netflix", added: "2026-12-25", url: "https://www.netflix.com/title/206584", note: "Directed by Steven Spielberg · IMDb 5.7" },
+    { title: "Marsupilami", year: 2026, app: "Prime Video", added: "2026-12-25", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.a8386b57-35cc-4271-9d6b-a663eec75611", note: "Directed by Philippe Lacheau · IMDb 6.3", kids: true },
     { title: "The Big Easy", year: 1986, lang: "English", app: "Prime Video", added: "2026-12-25", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.0ab942ff-70ab-dbf3-7f3b-3dba4fb4cc12", note: "Directed by Jim McBride · IMDb 6.5" },
     { title: "Serendipity", year: 2001, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/60021634", note: "Directed by Peter Chelsom · IMDb 6.9" },
     { title: "King Arthur: Legend of the Sword", year: 2017, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/80144140", note: "Directed by Guy Ritchie · IMDb 6.7" },
@@ -1314,9 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Bujjigaadu", year: 2008, lang: "Telugu", app: "Netflix", added: "2026-12-23", url: "https://www.netflix.com/title/81643778", note: "Directed by Puri Jagannadh · IMDb 6.3" },
     { title: "Kung Fu Hustle", year: 2004, app: "JioHotstar", added: "2026-12-23", url: "https://www.hotstar.com/in/movies/kung-fu-hustle/1271727855", note: "Directed by Stephen Chow · IMDb 7.7" },
     { title: "Citizen Vigilante", year: 2026, lang: "English", app: "JioHotstar", added: "2026-12-23", url: "https://www.hotstar.com/in/movies/citizen-vigilante/1271733048", note: "Directed by Uwe Boll · IMDb 5.7" },
-    { title: "Touch Chesi Chudu", year: 2018, lang: "Telugu", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/83345051", note: "Directed by Vikram Sirikonda · IMDb 4.8" },
-    { title: "Yes Man", year: 2008, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/70100379", note: "Directed by Peyton Reed · IMDb 6.8" },
-    { title: "Snow White and the Huntsman", year: 2012, lang: "English", app: "Netflix", added: "2026-12-22", url: "https://www.netflix.com/title/70217912", note: "Directed by Rupert Sanders · IMDb 6.1" },
   ],
 };
 
