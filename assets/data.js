@@ -1301,8 +1301,9 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-25",
+  checked: "2026-12-26",
   items: [
+    { title: "Novocaine", year: 2025, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/81316261", note: "Directed by Dan Berk  · IMDb 6.5" },
     { title: "Aakasamlo Oka Tara", year: 2026, lang: "Telugu", app: "Netflix", added: "2026-12-25", url: "https://www.netflix.com/title/81994052", note: "Directed by Pavan Sadineni · IMDb 8.6" },
     { title: "1941", year: 1979, lang: "English", app: "Netflix", added: "2026-12-25", url: "https://www.netflix.com/title/206584", note: "Directed by Steven Spielberg · IMDb 5.7" },
     { title: "Marsupilami", year: 2026, app: "Prime Video", added: "2026-12-25", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.a8386b57-35cc-4271-9d6b-a663eec75611", note: "Directed by Philippe Lacheau · IMDb 6.3", kids: true },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Hail Mary", year: 2026, lang: "Malayalam", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/83192182", note: "IMDb 7.6" },
     { title: "Bujjigaadu", year: 2008, lang: "Telugu", app: "Netflix", added: "2026-12-23", url: "https://www.netflix.com/title/81643778", note: "Directed by Puri Jagannadh · IMDb 6.3" },
     { title: "Kung Fu Hustle", year: 2004, app: "JioHotstar", added: "2026-12-23", url: "https://www.hotstar.com/in/movies/kung-fu-hustle/1271727855", note: "Directed by Stephen Chow · IMDb 7.7" },
-    { title: "Citizen Vigilante", year: 2026, lang: "English", app: "JioHotstar", added: "2026-12-23", url: "https://www.hotstar.com/in/movies/citizen-vigilante/1271733048", note: "Directed by Uwe Boll · IMDb 5.7" },
   ],
 };
 
