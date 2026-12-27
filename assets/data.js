@@ -1303,6 +1303,12 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-26",
   items: [
+    { title: "The Dark Knight", year: 2008, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70079583", note: "Directed by Christopher Nolan · IMDb 9.1" },
+    { title: "The Dark Knight Rises", year: 2012, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70213514", note: "Directed by Christopher Nolan · IMDb 8.4" },
+    { title: "Batman Begins", year: 2005, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70021642", note: "Directed by Christopher Nolan · IMDb 8.2" },
+    { title: "Sillu Karuppatti", year: 2019, lang: "Tamil", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/81218363", note: "Directed by Halitha Shameem · IMDb 7.9" },
+    { title: "Madhuram", year: 2021, lang: "Malayalam", app: "SonyLIV", added: "2026-12-26", url: "https://www.sonyliv.com/movies/madhuram-1000151488", note: "Directed by Ahammed Khabeer · IMDb 7.6" },
+    { title: "Maanaadu", year: 2021, lang: "Tamil", app: "SonyLIV", added: "2026-12-26", url: "https://www.sonyliv.com/movies/maanaadu-1000151936", note: "Directed by Venkat Prabhu · IMDb 8.1" },
     { title: "Novocaine", year: 2025, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/81316261", note: "Directed by Dan Berk  · IMDb 6.5" },
     { title: "Aakasamlo Oka Tara", year: 2026, lang: "Telugu", app: "Netflix", added: "2026-12-25", url: "https://www.netflix.com/title/81994052", note: "Directed by Pavan Sadineni · IMDb 8.6" },
     { title: "1941", year: 1979, lang: "English", app: "Netflix", added: "2026-12-25", url: "https://www.netflix.com/title/206584", note: "Directed by Steven Spielberg · IMDb 5.7" },
@@ -1311,12 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Serendipity", year: 2001, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/60021634", note: "Directed by Peter Chelsom · IMDb 6.9" },
     { title: "King Arthur: Legend of the Sword", year: 2017, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/80144140", note: "Directed by Guy Ritchie · IMDb 6.7" },
     { title: "Top Gun: Maverick", year: 2022, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/81198910", note: "Directed by Joseph Kosinski · IMDb 8.2" },
-    { title: "Top Gun", year: 1986, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/1056189", note: "Directed by Tony Scott · IMDb 7" },
-    { title: "Just Mercy", year: 2019, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/80207506", note: "Directed by Destin Daniel Cretton · IMDb 7.6" },
-    { title: "No Reservations", year: 2007, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/70058017", note: "Directed by Scott Hicks · IMDb 6.4" },
-    { title: "Hail Mary", year: 2026, lang: "Malayalam", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/83192182", note: "IMDb 7.6" },
-    { title: "Bujjigaadu", year: 2008, lang: "Telugu", app: "Netflix", added: "2026-12-23", url: "https://www.netflix.com/title/81643778", note: "Directed by Puri Jagannadh · IMDb 6.3" },
-    { title: "Kung Fu Hustle", year: 2004, app: "JioHotstar", added: "2026-12-23", url: "https://www.hotstar.com/in/movies/kung-fu-hustle/1271727855", note: "Directed by Stephen Chow · IMDb 7.7" },
   ],
 };
 
