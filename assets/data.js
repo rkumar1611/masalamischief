@@ -1301,8 +1301,9 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-26",
+  checked: "2026-12-27",
   items: [
+    { title: "Yamla Pagla Deewana 2", year: 2013, lang: "Hindi", app: "JioHotstar", added: "2026-12-27", url: "https://www.hotstar.com/in/movies/yamla-pagla-deewana-2/1271740234", note: "Directed by Sangeeth Sivan · IMDb 3.5" },
     { title: "The Dark Knight", year: 2008, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70079583", note: "Directed by Christopher Nolan · IMDb 9.1" },
     { title: "The Dark Knight Rises", year: 2012, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70213514", note: "Directed by Christopher Nolan · IMDb 8.4" },
     { title: "Batman Begins", year: 2005, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70021642", note: "Directed by Christopher Nolan · IMDb 8.2" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "The Big Easy", year: 1986, lang: "English", app: "Prime Video", added: "2026-12-25", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.0ab942ff-70ab-dbf3-7f3b-3dba4fb4cc12", note: "Directed by Jim McBride · IMDb 6.5" },
     { title: "Serendipity", year: 2001, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/60021634", note: "Directed by Peter Chelsom · IMDb 6.9" },
     { title: "King Arthur: Legend of the Sword", year: 2017, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/80144140", note: "Directed by Guy Ritchie · IMDb 6.7" },
-    { title: "Top Gun: Maverick", year: 2022, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/81198910", note: "Directed by Joseph Kosinski · IMDb 8.2" },
   ],
 };
 
