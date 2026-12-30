@@ -1303,6 +1303,8 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-30",
   items: [
+    { title: "Nota", year: 2018, lang: "Tamil", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/83344990", note: "Directed by Anand Shankar · IMDb 6.2" },
+    { title: "Surf's Up 2: WaveMania", year: 2017, lang: "English", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/80138493", note: "Directed by Henry Yu · IMDb 4.4", kids: true },
     { title: "Dookudu", year: 2011, lang: "Telugu", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/83345210", note: "Directed by Sreenu Vaitla · IMDb 7.4" },
     { title: "Ye Mantram Vesave", year: 2018, lang: "Telugu", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/83344972", note: "IMDb 3.7" },
     { title: "Geostorm", year: 2017, lang: "English", app: "Netflix", added: "2026-12-29", url: "https://www.netflix.com/title/80185871", note: "Directed by Dean Devlin · IMDb 5.4" },
@@ -1315,8 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Batman Begins", year: 2005, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70021642", note: "Directed by Christopher Nolan · IMDb 8.2" },
     { title: "Sillu Karuppatti", year: 2019, lang: "Tamil", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/81218363", note: "Directed by Halitha Shameem · IMDb 7.9" },
     { title: "Madhuram", year: 2021, lang: "Malayalam", app: "SonyLIV", added: "2026-12-26", url: "https://www.sonyliv.com/movies/madhuram-1000151488", note: "Directed by Ahammed Khabeer · IMDb 7.6" },
-    { title: "Maanaadu", year: 2021, lang: "Tamil", app: "SonyLIV", added: "2026-12-26", url: "https://www.sonyliv.com/movies/maanaadu-1000151936", note: "Directed by Venkat Prabhu · IMDb 8.1" },
-    { title: "Novocaine", year: 2025, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/81316261", note: "Directed by Dan Berk  · IMDb 6.5" },
   ],
 };
 
