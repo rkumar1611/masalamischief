@@ -1301,8 +1301,12 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-27",
+  checked: "2026-12-29",
   items: [
+    { title: "Geostorm", year: 2017, lang: "English", app: "Netflix", added: "2026-12-29", url: "https://www.netflix.com/title/80185871", note: "Directed by Dean Devlin · IMDb 5.4" },
+    { title: "Two Weeks Notice", year: 2002, lang: "English", app: "Netflix", added: "2026-12-29", url: "https://www.netflix.com/title/60024940", note: "Directed by Marc Lawrence · IMDb 6.2" },
+    { title: "DC League of Super-Pets", year: 2022, lang: "English", app: "Netflix", added: "2026-12-29", url: "https://www.netflix.com/title/81489833", note: "Directed by Jared Stern · IMDb 6.8", kids: true },
+    { title: "Pad Man", year: 2018, lang: "Hindi", app: "JioHotstar", added: "2026-12-29", url: "https://www.hotstar.com/in/movies/pad-man/1271739423", note: "Directed by R. Balki · IMDb 7.8" },
     { title: "Yamla Pagla Deewana 2", year: 2013, lang: "Hindi", app: "JioHotstar", added: "2026-12-27", url: "https://www.hotstar.com/in/movies/yamla-pagla-deewana-2/1271740234", note: "Directed by Sangeeth Sivan · IMDb 3.5" },
     { title: "The Dark Knight", year: 2008, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70079583", note: "Directed by Christopher Nolan · IMDb 9.1" },
     { title: "The Dark Knight Rises", year: 2012, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70213514", note: "Directed by Christopher Nolan · IMDb 8.4" },
@@ -1313,10 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Novocaine", year: 2025, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/81316261", note: "Directed by Dan Berk  · IMDb 6.5" },
     { title: "Aakasamlo Oka Tara", year: 2026, lang: "Telugu", app: "Netflix", added: "2026-12-25", url: "https://www.netflix.com/title/81994052", note: "Directed by Pavan Sadineni · IMDb 8.6" },
     { title: "1941", year: 1979, lang: "English", app: "Netflix", added: "2026-12-25", url: "https://www.netflix.com/title/206584", note: "Directed by Steven Spielberg · IMDb 5.7" },
-    { title: "Marsupilami", year: 2026, app: "Prime Video", added: "2026-12-25", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.a8386b57-35cc-4271-9d6b-a663eec75611", note: "Directed by Philippe Lacheau · IMDb 6.3", kids: true },
-    { title: "The Big Easy", year: 1986, lang: "English", app: "Prime Video", added: "2026-12-25", url: "https://www.primevideo.com/detail?gti=amzn1.dv.gti.0ab942ff-70ab-dbf3-7f3b-3dba4fb4cc12", note: "Directed by Jim McBride · IMDb 6.5" },
-    { title: "Serendipity", year: 2001, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/60021634", note: "Directed by Peter Chelsom · IMDb 6.9" },
-    { title: "King Arthur: Legend of the Sword", year: 2017, lang: "English", app: "Netflix", added: "2026-12-24", url: "https://www.netflix.com/title/80144140", note: "Directed by Guy Ritchie · IMDb 6.7" },
   ],
 };
 
