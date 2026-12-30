@@ -1301,8 +1301,10 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-29",
+  checked: "2026-12-30",
   items: [
+    { title: "Dookudu", year: 2011, lang: "Telugu", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/83345210", note: "Directed by Sreenu Vaitla · IMDb 7.4" },
+    { title: "Ye Mantram Vesave", year: 2018, lang: "Telugu", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/83344972", note: "IMDb 3.7" },
     { title: "Geostorm", year: 2017, lang: "English", app: "Netflix", added: "2026-12-29", url: "https://www.netflix.com/title/80185871", note: "Directed by Dean Devlin · IMDb 5.4" },
     { title: "Two Weeks Notice", year: 2002, lang: "English", app: "Netflix", added: "2026-12-29", url: "https://www.netflix.com/title/60024940", note: "Directed by Marc Lawrence · IMDb 6.2" },
     { title: "DC League of Super-Pets", year: 2022, lang: "English", app: "Netflix", added: "2026-12-29", url: "https://www.netflix.com/title/81489833", note: "Directed by Jared Stern · IMDb 6.8", kids: true },
@@ -1315,8 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Madhuram", year: 2021, lang: "Malayalam", app: "SonyLIV", added: "2026-12-26", url: "https://www.sonyliv.com/movies/madhuram-1000151488", note: "Directed by Ahammed Khabeer · IMDb 7.6" },
     { title: "Maanaadu", year: 2021, lang: "Tamil", app: "SonyLIV", added: "2026-12-26", url: "https://www.sonyliv.com/movies/maanaadu-1000151936", note: "Directed by Venkat Prabhu · IMDb 8.1" },
     { title: "Novocaine", year: 2025, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/81316261", note: "Directed by Dan Berk  · IMDb 6.5" },
-    { title: "Aakasamlo Oka Tara", year: 2026, lang: "Telugu", app: "Netflix", added: "2026-12-25", url: "https://www.netflix.com/title/81994052", note: "Directed by Pavan Sadineni · IMDb 8.6" },
-    { title: "1941", year: 1979, lang: "English", app: "Netflix", added: "2026-12-25", url: "https://www.netflix.com/title/206584", note: "Directed by Steven Spielberg · IMDb 5.7" },
   ],
 };
 
