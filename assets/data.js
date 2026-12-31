@@ -1301,8 +1301,11 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-30",
+  checked: "2026-12-31",
   items: [
+    { title: "Sonic the Hedgehog 2", year: 2022, lang: "English", app: "Netflix", added: "2026-12-31", url: "https://www.netflix.com/title/81511780", note: "Directed by Jeff Fowler · IMDb 6.5", kids: true },
+    { title: "Inside Man", year: 2006, lang: "English", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/70044379", note: "Directed by Spike Lee · IMDb 7.6" },
+    { title: "Are We Done Yet?", year: 2007, lang: "English", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/70058008", note: "Directed by Steve Carr · IMDb 4.4", kids: true },
     { title: "Nota", year: 2018, lang: "Tamil", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/83344990", note: "Directed by Anand Shankar · IMDb 6.2" },
     { title: "Surf's Up 2: WaveMania", year: 2017, lang: "English", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/80138493", note: "Directed by Henry Yu · IMDb 4.4", kids: true },
     { title: "Dookudu", year: 2011, lang: "Telugu", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/83345210", note: "Directed by Sreenu Vaitla · IMDb 7.4" },
@@ -1314,9 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Yamla Pagla Deewana 2", year: 2013, lang: "Hindi", app: "JioHotstar", added: "2026-12-27", url: "https://www.hotstar.com/in/movies/yamla-pagla-deewana-2/1271740234", note: "Directed by Sangeeth Sivan · IMDb 3.5" },
     { title: "The Dark Knight", year: 2008, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70079583", note: "Directed by Christopher Nolan · IMDb 9.1" },
     { title: "The Dark Knight Rises", year: 2012, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70213514", note: "Directed by Christopher Nolan · IMDb 8.4" },
-    { title: "Batman Begins", year: 2005, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70021642", note: "Directed by Christopher Nolan · IMDb 8.2" },
-    { title: "Sillu Karuppatti", year: 2019, lang: "Tamil", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/81218363", note: "Directed by Halitha Shameem · IMDb 7.9" },
-    { title: "Madhuram", year: 2021, lang: "Malayalam", app: "SonyLIV", added: "2026-12-26", url: "https://www.sonyliv.com/movies/madhuram-1000151488", note: "Directed by Ahammed Khabeer · IMDb 7.6" },
   ],
 };
 
