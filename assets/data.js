@@ -1303,6 +1303,7 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-31",
   items: [
+    { title: "The Roommate", year: 2011, lang: "English", app: "SonyLIV", added: "2026-12-31", url: "https://www.sonyliv.com/movies/the-roommate-1090559600", note: "Directed by Christian E. Christiansen · IMDb 4.8" },
     { title: "Sonic the Hedgehog 2", year: 2022, lang: "English", app: "Netflix", added: "2026-12-31", url: "https://www.netflix.com/title/81511780", note: "Directed by Jeff Fowler · IMDb 6.5", kids: true },
     { title: "Inside Man", year: 2006, lang: "English", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/70044379", note: "Directed by Spike Lee · IMDb 7.6" },
     { title: "Are We Done Yet?", year: 2007, lang: "English", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/70058008", note: "Directed by Steve Carr · IMDb 4.4", kids: true },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Pad Man", year: 2018, lang: "Hindi", app: "JioHotstar", added: "2026-12-29", url: "https://www.hotstar.com/in/movies/pad-man/1271739423", note: "Directed by R. Balki · IMDb 7.8" },
     { title: "Yamla Pagla Deewana 2", year: 2013, lang: "Hindi", app: "JioHotstar", added: "2026-12-27", url: "https://www.hotstar.com/in/movies/yamla-pagla-deewana-2/1271740234", note: "Directed by Sangeeth Sivan · IMDb 3.5" },
     { title: "The Dark Knight", year: 2008, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70079583", note: "Directed by Christopher Nolan · IMDb 9.1" },
-    { title: "The Dark Knight Rises", year: 2012, lang: "English", app: "Netflix", added: "2026-12-26", url: "https://www.netflix.com/title/70213514", note: "Directed by Christopher Nolan · IMDb 8.4" },
   ],
 };
 
