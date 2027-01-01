@@ -1303,6 +1303,7 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2027-01-01",
   items: [
+    { title: "The Terminal", year: 2004, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/the-terminal/1271740661", note: "Directed by Steven Spielberg · IMDb 7.4" },
     { title: "The Notebook", year: 2004, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/60036227", note: "Directed by Nick Cassavetes · IMDb 7.8" },
     { title: "The Great Gatsby", year: 2013, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/70244437", note: "Directed by Baz Luhrmann · IMDb 7.2" },
     { title: "Wrath of the Titans", year: 2012, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/70213469", note: "Directed by Jonathan Liebesman · IMDb 5.7" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "The SpongeBob SquarePants Movie", year: 2004, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/the-spongebob-squarepants-movie/1271741304", note: "Directed by Stephen Hillenburg · IMDb 7.2", kids: true },
     { title: "Downsizing", year: 2017, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/downsizing/1271741649", note: "Directed by Alexander Payne · IMDb 5.8" },
     { title: "Baywatch", year: 2017, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/baywatch/1271739367", note: "Directed by Seth Gordon · IMDb 5.5" },
-    { title: "Jack Ryan: Shadow Recruit", year: 2014, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/jack-ryan-shadow-recruit/1271741650", note: "Directed by Kenneth Branagh · IMDb 6.2" },
   ],
 };
 
