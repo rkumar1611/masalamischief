@@ -1301,22 +1301,22 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2026-12-31",
+  checked: "2027-01-01",
   items: [
-    { title: "The Son", year: 2022, lang: "English", app: "Netflix", added: "2026-12-31", url: "https://www.netflix.com/title/81630458", note: "Directed by Florian Zeller · IMDb 6.5" },
-    { title: "I Still Know What You Did Last Summer", year: 1998, lang: "English", app: "Netflix", added: "2026-12-31", url: "https://www.netflix.com/title/18021616", note: "Directed by Danny Cannon · IMDb 4.8" },
-    { title: "The New World", year: 2005, lang: "English", app: "Netflix", added: "2026-12-31", url: "https://www.netflix.com/title/70021657", note: "Directed by Terrence Malick · IMDb 6.7" },
-    { title: "Focus", year: 2015, lang: "English", app: "Netflix", added: "2026-12-31", url: "https://www.netflix.com/title/80015343", note: "Directed by Glenn Ficarra  · IMDb 6.6" },
-    { title: "xXx: State of the Union", year: 2005, lang: "English", app: "SonyLIV", added: "2026-12-31", url: "https://www.sonyliv.com/movies/xxx-state-of-the-union-1090559722", note: "Directed by Lee Tamahori · IMDb 4.5" },
-    { title: "The Roommate", year: 2011, lang: "English", app: "SonyLIV", added: "2026-12-31", url: "https://www.sonyliv.com/movies/the-roommate-1090559600", note: "Directed by Christian E. Christiansen · IMDb 4.8" },
-    { title: "Sonic the Hedgehog 2", year: 2022, lang: "English", app: "Netflix", added: "2026-12-31", url: "https://www.netflix.com/title/81511780", note: "Directed by Jeff Fowler · IMDb 6.5", kids: true },
-    { title: "Inside Man", year: 2006, lang: "English", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/70044379", note: "Directed by Spike Lee · IMDb 7.6" },
-    { title: "Are We Done Yet?", year: 2007, lang: "English", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/70058008", note: "Directed by Steve Carr · IMDb 4.4", kids: true },
-    { title: "Nota", year: 2018, lang: "Tamil", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/83344990", note: "Directed by Anand Shankar · IMDb 6.2" },
-    { title: "Surf's Up 2: WaveMania", year: 2017, lang: "English", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/80138493", note: "Directed by Henry Yu · IMDb 4.4", kids: true },
-    { title: "Dookudu", year: 2011, lang: "Telugu", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/83345210", note: "Directed by Sreenu Vaitla · IMDb 7.4" },
-    { title: "Ye Mantram Vesave", year: 2018, lang: "Telugu", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/83344972", note: "IMDb 3.7" },
-    { title: "Geostorm", year: 2017, lang: "English", app: "Netflix", added: "2026-12-29", url: "https://www.netflix.com/title/80185871", note: "Directed by Dean Devlin · IMDb 5.4" },
+    { title: "The Notebook", year: 2004, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/60036227", note: "Directed by Nick Cassavetes · IMDb 7.8" },
+    { title: "The Great Gatsby", year: 2013, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/70244437", note: "Directed by Baz Luhrmann · IMDb 7.2" },
+    { title: "Wrath of the Titans", year: 2012, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/70213469", note: "Directed by Jonathan Liebesman · IMDb 5.7" },
+    { title: "Unknown", year: 2011, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/70139387", note: "Directed by Jaume Collet-Serra · IMDb 6.8" },
+    { title: "Scream", year: 1996, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/scream/1271741713", note: "Directed by Wes Craven · IMDb 7.5" },
+    { title: "Smile", year: 2022, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/smile/1271399229", note: "Directed by Parker Finn · IMDb 6.5" },
+    { title: "Scream 2", year: 1997, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/scream-2/1271741721", note: "Directed by Wes Craven · IMDb 6.4" },
+    { title: "Lara Croft: Tomb Raider", year: 2001, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/lara-croft-tomb-raider/1271741778", note: "Directed by Simon West · IMDb 5.8" },
+    { title: "Dungeons & Dragons: Honor Among Thieves", year: 2023, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/dungeons-and-dragons-honour-among-thieves/1271741902", note: "Directed by John Francis Daley  · IMDb 7.2" },
+    { title: "The Last Airbender", year: 2010, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/the-last-airbender/1271741904", note: "Directed by M. Night Shyamalan · IMDb 3.9", kids: true },
+    { title: "The SpongeBob SquarePants Movie", year: 2004, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/the-spongebob-squarepants-movie/1271741304", note: "Directed by Stephen Hillenburg · IMDb 7.2", kids: true },
+    { title: "Downsizing", year: 2017, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/downsizing/1271741649", note: "Directed by Alexander Payne · IMDb 5.8" },
+    { title: "Baywatch", year: 2017, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/baywatch/1271739367", note: "Directed by Seth Gordon · IMDb 5.5" },
+    { title: "Jack Ryan: Shadow Recruit", year: 2014, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/jack-ryan-shadow-recruit/1271741650", note: "Directed by Kenneth Branagh · IMDb 6.2" },
   ],
 };
 
