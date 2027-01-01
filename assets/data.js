@@ -1303,6 +1303,9 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2026-12-31",
   items: [
+    { title: "The Son", year: 2022, lang: "English", app: "Netflix", added: "2026-12-31", url: "https://www.netflix.com/title/81630458", note: "Directed by Florian Zeller · IMDb 6.5" },
+    { title: "I Still Know What You Did Last Summer", year: 1998, lang: "English", app: "Netflix", added: "2026-12-31", url: "https://www.netflix.com/title/18021616", note: "Directed by Danny Cannon · IMDb 4.8" },
+    { title: "The New World", year: 2005, lang: "English", app: "Netflix", added: "2026-12-31", url: "https://www.netflix.com/title/70021657", note: "Directed by Terrence Malick · IMDb 6.7" },
     { title: "Focus", year: 2015, lang: "English", app: "Netflix", added: "2026-12-31", url: "https://www.netflix.com/title/80015343", note: "Directed by Glenn Ficarra  · IMDb 6.6" },
     { title: "xXx: State of the Union", year: 2005, lang: "English", app: "SonyLIV", added: "2026-12-31", url: "https://www.sonyliv.com/movies/xxx-state-of-the-union-1090559722", note: "Directed by Lee Tamahori · IMDb 4.5" },
     { title: "The Roommate", year: 2011, lang: "English", app: "SonyLIV", added: "2026-12-31", url: "https://www.sonyliv.com/movies/the-roommate-1090559600", note: "Directed by Christian E. Christiansen · IMDb 4.8" },
@@ -1314,9 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Dookudu", year: 2011, lang: "Telugu", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/83345210", note: "Directed by Sreenu Vaitla · IMDb 7.4" },
     { title: "Ye Mantram Vesave", year: 2018, lang: "Telugu", app: "Netflix", added: "2026-12-30", url: "https://www.netflix.com/title/83344972", note: "IMDb 3.7" },
     { title: "Geostorm", year: 2017, lang: "English", app: "Netflix", added: "2026-12-29", url: "https://www.netflix.com/title/80185871", note: "Directed by Dean Devlin · IMDb 5.4" },
-    { title: "Two Weeks Notice", year: 2002, lang: "English", app: "Netflix", added: "2026-12-29", url: "https://www.netflix.com/title/60024940", note: "Directed by Marc Lawrence · IMDb 6.2" },
-    { title: "DC League of Super-Pets", year: 2022, lang: "English", app: "Netflix", added: "2026-12-29", url: "https://www.netflix.com/title/81489833", note: "Directed by Jared Stern · IMDb 6.8", kids: true },
-    { title: "Pad Man", year: 2018, lang: "Hindi", app: "JioHotstar", added: "2026-12-29", url: "https://www.hotstar.com/in/movies/pad-man/1271739423", note: "Directed by R. Balki · IMDb 7.8" },
   ],
 };
 
