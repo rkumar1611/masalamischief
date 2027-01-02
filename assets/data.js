@@ -1301,8 +1301,9 @@ const PARENT_NOTES = {
 // "New on OTT this week" strip on the home page, from JustWatch India's new-arrivals page.
 // Refresh weekly: update checked and replace the items (url = the film's page on that app).
 const NEW_ON_OTT = {
-  checked: "2027-01-01",
+  checked: "2027-01-02",
   items: [
+    { title: "Knight and Day", year: 2010, lang: "English", app: "JioHotstar", added: "2027-01-02", url: "https://www.hotstar.com/in/movies/knight-and-day/1271742208", note: "Directed by James Mangold · IMDb 6.3" },
     { title: "The Patriot", year: 2000, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/60001044", note: "Directed by Roland Emmerich · IMDb 7.2" },
     { title: "Layer Cake", year: 2004, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/70020730", note: "Directed by Matthew Vaughn · IMDb 7.2" },
     { title: "The Lady in the Van", year: 2015, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/80062034", note: "Directed by Nicholas Hytner · IMDb 6.7" },
@@ -1316,7 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Unknown", year: 2011, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/70139387", note: "Directed by Jaume Collet-Serra · IMDb 6.8" },
     { title: "Scream", year: 1996, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/scream/1271741713", note: "Directed by Wes Craven · IMDb 7.5" },
     { title: "Smile", year: 2022, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/smile/1271399229", note: "Directed by Parker Finn · IMDb 6.5" },
-    { title: "Scream 2", year: 1997, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/scream-2/1271741721", note: "Directed by Wes Craven · IMDb 6.4" },
   ],
 };
 
