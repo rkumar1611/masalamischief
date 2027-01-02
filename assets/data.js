@@ -1303,6 +1303,12 @@ const PARENT_NOTES = {
 const NEW_ON_OTT = {
   checked: "2027-01-01",
   items: [
+    { title: "The Patriot", year: 2000, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/60001044", note: "Directed by Roland Emmerich · IMDb 7.2" },
+    { title: "Layer Cake", year: 2004, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/70020730", note: "Directed by Matthew Vaughn · IMDb 7.2" },
+    { title: "The Lady in the Van", year: 2015, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/80062034", note: "Directed by Nicholas Hytner · IMDb 6.7" },
+    { title: "Bye Bye Birdie", year: 1963, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/342088", note: "Directed by George Sidney · IMDb 6.6" },
+    { title: "Jack Ryan: Shadow Recruit", year: 2014, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/jack-ryan-shadow-recruit/1271741650", note: "Directed by Kenneth Branagh · IMDb 6.2" },
+    { title: "Lara Croft: Tomb Raider - The Cradle of Life", year: 2003, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/lara-croft-tomb-raider-the-cradle-of-life/1271740662", note: "Directed by Jan de Bont · IMDb 5.5" },
     { title: "The Terminal", year: 2004, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/the-terminal/1271740661", note: "Directed by Steven Spielberg · IMDb 7.4" },
     { title: "The Notebook", year: 2004, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/60036227", note: "Directed by Nick Cassavetes · IMDb 7.8" },
     { title: "The Great Gatsby", year: 2013, lang: "English", app: "Netflix", added: "2027-01-01", url: "https://www.netflix.com/title/70244437", note: "Directed by Baz Luhrmann · IMDb 7.2" },
@@ -1311,12 +1317,6 @@ const NEW_ON_OTT = {
     { title: "Scream", year: 1996, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/scream/1271741713", note: "Directed by Wes Craven · IMDb 7.5" },
     { title: "Smile", year: 2022, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/smile/1271399229", note: "Directed by Parker Finn · IMDb 6.5" },
     { title: "Scream 2", year: 1997, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/scream-2/1271741721", note: "Directed by Wes Craven · IMDb 6.4" },
-    { title: "Lara Croft: Tomb Raider", year: 2001, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/lara-croft-tomb-raider/1271741778", note: "Directed by Simon West · IMDb 5.8" },
-    { title: "Dungeons & Dragons: Honor Among Thieves", year: 2023, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/dungeons-and-dragons-honour-among-thieves/1271741902", note: "Directed by John Francis Daley  · IMDb 7.2" },
-    { title: "The Last Airbender", year: 2010, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/the-last-airbender/1271741904", note: "Directed by M. Night Shyamalan · IMDb 3.9", kids: true },
-    { title: "The SpongeBob SquarePants Movie", year: 2004, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/the-spongebob-squarepants-movie/1271741304", note: "Directed by Stephen Hillenburg · IMDb 7.2", kids: true },
-    { title: "Downsizing", year: 2017, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/downsizing/1271741649", note: "Directed by Alexander Payne · IMDb 5.8" },
-    { title: "Baywatch", year: 2017, lang: "English", app: "JioHotstar", added: "2027-01-01", url: "https://www.hotstar.com/in/movies/baywatch/1271739367", note: "Directed by Seth Gordon · IMDb 5.5" },
   ],
 };
 
